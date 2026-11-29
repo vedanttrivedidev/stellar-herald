@@ -5,43 +5,38 @@
   "Physics",
   "Space"
  ],
- "breaking": [
-  {
-   "h": "Jensen Huang Returns 11 Days After Resignation... First Explanation at Open Senate Hearing - news.sbs.co.kr",
-   "t": "",
-   "l": [
-    [
-     "news.sbs.co.kr",
-     "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yOFdpS2UzT25adjNvODRVRFNSY2kzczU5MmZQR1dXQmtaTVdVUC0zR3htWVlZUkpCa2ZrcmtNYVZGcUxrNFpPdUlLSTR2b0cyaHFvOW5PQUhwUk8ybG9oVUh5YUIyVklwVUlvS3dR?oc=5"
-    ],
-    [
-     "finance.biggo.com",
-     "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IUGZwamk5YzVkaDZIa0JBTTY3RVZ6WXpQbi1jX2hEZE5nRVVkVTliQWdWZl80YlhfNUZSZW1pOEFhNVpCVUk4OE9pb0tPTl9mbVk3bFVYSHRpaUtzamF2bklubXBMQ2hsX0JfUndpQ1VFREYxT3c?oc=5"
-    ],
-    [
-     "udaipurkiran.com",
-     "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTEl1dHhTT0lnMUFmeFUtaUFVRWtsUHZzbndfRFFjWS1PZW5WeHc4Rkt1cjFoWTZ5ejJyWV9hWDdaRE5JZS16MmQwY3g1WW1hNWZOVUhlaGhQdU1ucTFqZGl3VTdGeDUzYmpQU3F6UG1mZUhoc0J0UUkxQkxsdjlTYlp0MVlwOWVvQUJzYVZwOGZXZmpmbVlwWm0yN0ZlVHc?oc=5"
-    ]
-   ]
-  }
- ],
+ "breaking": [],
  "stories": [
   {
    "s": "Economics in Tech",
-   "h": "Congress Questions Nvidia CEO Huang Over China Chip Security - SuaraGarut.ID",
+   "h": "HardKr Exclusive: Edge-Side AI Chip Startup Secures Over 2 Billion Yuan Funding in Half a Year with Shipments Surpassing 10 Million Units - eu.36kr.com",
    "t": "",
    "l": [
     [
-     "suaragarut.id",
-     "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CX2szQ1FiSDFXU3hoU2JYODk4UjQyUzBzbDVQTlh0SFR1eUd1b1hKWnJWTmpYd0tXMko0SFQ0akdNU2EyeTYzUXVpWnBibUQySHVRcXhZM2pmQUljVXUwZE9wYlM4QVFOcEh0YkJzQzRfdkNQ?oc=5"
-    ],
+     "eu.36kr.com",
+     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5iWG9wQW9zQklFamlrdUkwTHdjR3cybEJnZHFTZFRZMjhzenFxRlRSZGN6Q1FXM3NxOUpGWjNqWVJaeEsxajUtZjNVX3l5d2RpVG9J?oc=5"
+    ]
+   ]
+  },
+  {
+   "s": "Space",
+   "h": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+   "t": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+   "l": [
     [
-     "tomshardware.com",
-     "https://news.google.com/rss/articles/CBMihwJBVV95cUxNMnN1Qkh4anJiLTlnS2huakZXUWFsU05xYUU2aWZQejA1NTY0SWQ5RUZvNFJvQnhicndFbUVXN1NUaWFxQ25TRFBiR3B1eG5tdXYyTWdYcHdxT0JVZWxqeTA5c0UtcGpRSE9yUVYzTmdLbGI2TzY4SWF1YzctOUxVcUh3TlRTNURycHZXeUlPNTd4U3JHSXVDUHR2NEs3YUVYNjVfRm5YTkFLNVNackhwQjh1TkRPZlQyMjFtZDV2c1BVRWNHU2pWdHZOOWZ1MjhaOEg2Z3MzNWRfdDNhckxqaHhLcm1jQTRfbEFIZW5UQ2h4YkkzU1V4S1RWTjM0Y1U4NE9yWjl3OA?oc=5"
-    ],
+     "science.nasa.gov",
+     "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/"
+    ]
+   ]
+  },
+  {
+   "s": "Science",
+   "h": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
+   "t": "5 billion years ago. Scientists discovered that traces of the planet’s earliest crust abruptly disappeared from the geological record, signaling a dramatic change in how Earth’s surface evolved.",
+   "l": [
     [
-     "npr.org",
-     "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcUNzbnhnVDRJSUFPaGdBdHFCMmVxZXE4UTI5cDlNRVYxVVpzSEtmOGo0d1FpOHRiOGNZcnRZS0tncnBBV2NJazdvZlp0Y1hjMXZmUG4tWlZRREVMZmg1UGZvU2k2M3hhZEJ5T1VGTEltREs2SnMxcW94U2xIVXR1WjMyYmozQVdTblU5RV92V3dFcm9DU0JmMkxScnFicW1BMWRxOG1NdVRBWVFBRVhQcTd0ci02TDg?oc=5"
+     "sciencedaily.com",
+     "https://www.sciencedaily.com/releases/2026/11/261128193114.htm"
     ]
    ]
   },
@@ -68,32 +63,6 @@
     [
      "phys.org",
      "https://phys.org/news/2026-11-lab-electrons-gain-energy-magnetic.html"
-    ]
-   ]
-  },
-  {
-   "s": "Space",
-   "h": "Every sci-fi Blu-ray Black Friday deal at Amazon that I want",
-   "t": "From Interstellar to Star Trek, here are the best Black Friday Blu-ray deals available on Amazon right now.",
-   "l": [
-    [
-     "space.com",
-     "https://www.space.com/entertainment/space-movies-shows/every-sci-fi-blu-ray-on-offer-at-amazon-for-black-friday"
-    ],
-    [
-     "theverge.com",
-     "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas"
-    ]
-   ]
-  },
-  {
-   "s": "Science",
-   "h": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
-   "t": "Yale researchers have discovered that moderate calorie restriction reduces an immune protein linked to aging and chronic inflammation, apparently independently of weight loss.",
-   "l": [
-    [
-     "sciencedaily.com",
-     "https://www.sciencedaily.com/releases/2026/11/261128010416.htm"
     ]
    ]
   }
