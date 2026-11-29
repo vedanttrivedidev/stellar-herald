@@ -1,72 +1,99 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "notify": [
   "Technology",
   "Physics",
   "Space"
  ],
- "breaking": [],
- "stories": [
+ "breaking": [
   {
-   "s": "Technology",
-   "h": "The absolute best Black Friday deals you can still get",
-   "t": "Black Friday is nearly over, but many of this year’s best deals are still available. You can still find some of the lowest prices we’ve seen in-store and online for video games, wireless earbuds, TVs, robot vacuums, and so much more.",
-   "l": [
-    [
-     "theverge.com",
-     "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas"
-    ],
-    [
-     "arstechnica.com",
-     "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/"
-    ],
-    [
-     "space.com",
-     "https://www.space.com/stargazing/astrophotography/the-lowest-price-ever-on-the-canon-eos-r6-ii-tops-some-of-the-best-black-friday-camera-deals-weve-seen-today"
-    ]
-   ]
-  },
-  {
-   "s": "Economics in Tech",
-   "h": "BigBear.ai Gains 6.92% as Tech Rebounds - Wisevoter",
+   "h": "Jensen Huang Returns 11 Days After Resignation... First Explanation at Open Senate Hearing - news.sbs.co.kr",
    "t": "",
    "l": [
     [
-     "wisevoter.com",
-     "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS3pLb3FJcEpnRExmNnJ3dWRKYTRMalNLTGRzck1aeGRvR2RnWDJYNXhhOWVYWnlIMjhMZXpMRVYwVU9NdTRaUE42ZnZjbENtQjd3MWRlZFpYZnZ1SW1VM1lDUFJzaF9GeGR5dngtWFp4QkIzMFhnQlNERW11bXpkQWlJWQ?oc=5"
+     "news.sbs.co.kr",
+     "https://news.google.com/rss/articles/CBMibkFVX3lxTE5yOFdpS2UzT25adjNvODRVRFNSY2kzczU5MmZQR1dXQmtaTVdVUC0zR3htWVlZUkpCa2ZrcmtNYVZGcUxrNFpPdUlLSTR2b0cyaHFvOW5PQUhwUk8ybG9oVUh5YUIyVklwVUlvS3dR?oc=5"
+    ],
+    [
+     "finance.biggo.com",
+     "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IUGZwamk5YzVkaDZIa0JBTTY3RVZ6WXpQbi1jX2hEZE5nRVVkVTliQWdWZl80YlhfNUZSZW1pOEFhNVpCVUk4OE9pb0tPTl9mbVk3bFVYSHRpaUtzamF2bklubXBMQ2hsX0JfUndpQ1VFREYxT3c?oc=5"
+    ],
+    [
+     "udaipurkiran.com",
+     "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTEl1dHhTT0lnMUFmeFUtaUFVRWtsUHZzbndfRFFjWS1PZW5WeHc4Rkt1cjFoWTZ5ejJyWV9hWDdaRE5JZS16MmQwY3g1WW1hNWZOVUhlaGhQdU1ucTFqZGl3VTdGeDUzYmpQU3F6UG1mZUhoc0J0UUkxQkxsdjlTYlp0MVlwOWVvQUJzYVZwOGZXZmpmbVlwWm0yN0ZlVHc?oc=5"
+    ]
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "s": "Economics in Tech",
+   "h": "Congress Questions Nvidia CEO Huang Over China Chip Security - SuaraGarut.ID",
+   "t": "",
+   "l": [
+    [
+     "suaragarut.id",
+     "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CX2szQ1FiSDFXU3hoU2JYODk4UjQyUzBzbDVQTlh0SFR1eUd1b1hKWnJWTmpYd0tXMko0SFQ0akdNU2EyeTYzUXVpWnBibUQySHVRcXhZM2pmQUljVXUwZE9wYlM4QVFOcEh0YkJzQzRfdkNQ?oc=5"
+    ],
+    [
+     "tomshardware.com",
+     "https://news.google.com/rss/articles/CBMihwJBVV95cUxNMnN1Qkh4anJiLTlnS2huakZXUWFsU05xYUU2aWZQejA1NTY0SWQ5RUZvNFJvQnhicndFbUVXN1NUaWFxQ25TRFBiR3B1eG5tdXYyTWdYcHdxT0JVZWxqeTA5c0UtcGpRSE9yUVYzTmdLbGI2TzY4SWF1YzctOUxVcUh3TlRTNURycHZXeUlPNTd4U3JHSXVDUHR2NEs3YUVYNjVfRm5YTkFLNVNackhwQjh1TkRPZlQyMjFtZDV2c1BVRWNHU2pWdHZOOWZ1MjhaOEg2Z3MzNWRfdDNhckxqaHhLcm1jQTRfbEFIZW5UQ2h4YkkzU1V4S1RWTjM0Y1U4NE9yWjl3OA?oc=5"
+    ],
+    [
+     "npr.org",
+     "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcUNzbnhnVDRJSUFPaGdBdHFCMmVxZXE4UTI5cDlNRVYxVVpzSEtmOGo0d1FpOHRiOGNZcnRZS0tncnBBV2NJazdvZlp0Y1hjMXZmUG4tWlZRREVMZmg1UGZvU2k2M3hhZEJ5T1VGTEltREs2SnMxcW94U2xIVXR1WjMyYmozQVdTblU5RV92V3dFcm9DU0JmMkxScnFicW1BMWRxOG1NdVRBWVFBRVhQcTd0ci02TDg?oc=5"
     ]
    ]
   },
   {
-   "s": "Space",
-   "h": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
-   "t": "APOD Science APOD APOD: 2026 November 28 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+   "s": "Technology",
+   "h": "Almost every great Black Friday deal is still available",
+   "t": "Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are still available, but some retailers plan to end theirs once the clock turns to early Sunday morning.",
    "l": [
     [
-     "science.nasa.gov",
-     "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/"
+     "theverge.com",
+     "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas"
+    ],
+    [
+     "space.com",
+     "https://www.space.com/entertainment/space-movies-shows/every-sci-fi-blu-ray-on-offer-at-amazon-for-black-friday"
     ]
    ]
   },
   {
    "s": "Physics",
-   "h": "New research establishes fundamental complexity limit for quantum circuit optimization",
-   "t": "Quantum circuit optimization is an important research area, as the computational resources required to execute quantum algorithms remain a major challenge.",
+   "h": "Lab experiment shows how electrons gain energy during magnetic reconnection",
+   "t": "Within a plasma, magnetic field lines can break apart and join up again in a new arrangement, releasing huge amounts of stored magnetic energy in the process.",
    "l": [
     [
      "phys.org",
-     "https://phys.org/news/2026-11-fundamental-complexity-limit-quantum-circuit.html"
+     "https://phys.org/news/2026-11-lab-electrons-gain-energy-magnetic.html"
+    ]
+   ]
+  },
+  {
+   "s": "Space",
+   "h": "Every sci-fi Blu-ray Black Friday deal at Amazon that I want",
+   "t": "From Interstellar to Star Trek, here are the best Black Friday Blu-ray deals available on Amazon right now.",
+   "l": [
+    [
+     "space.com",
+     "https://www.space.com/entertainment/space-movies-shows/every-sci-fi-blu-ray-on-offer-at-amazon-for-black-friday"
+    ],
+    [
+     "theverge.com",
+     "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas"
     ]
    ]
   },
   {
    "s": "Science",
-   "h": "The narwhal’s legendary “unicorn horn” holds a remarkable engineering secret",
-   "t": "The narwhal’s iconic spiral tusk, once prized in Europe as the horn of a mythical unicorn, conceals an extraordinary feat of natural engineering.",
+   "h": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
+   "t": "Yale researchers have discovered that moderate calorie restriction reduces an immune protein linked to aging and chronic inflammation, apparently independently of weight loss.",
    "l": [
     [
      "sciencedaily.com",
-     "https://www.sciencedaily.com/releases/2026/11/261126063316.htm"
+     "https://www.sciencedaily.com/releases/2026/11/261128010416.htm"
     ]
    ]
   }
