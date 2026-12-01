@@ -1,79 +1,106 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "notify": [
   "Technology",
   "Physics",
   "Space"
  ],
- "breaking": [],
- "stories": [
+ "breaking": [
   {
-   "s": "Technology",
-   "h": "The best Cyber Monday deals we’ve found so far",
-   "t": "Cyber Monday is here, capping off the weekend full of holiday deals and discounts with one final round of offers.",
-   "l": [
-    [
-     "theverge.com",
-     "https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas"
-    ],
-    [
-     "space.com",
-     "https://www.space.com/entertainment/space-movies-shows/the-best-telescopes-weve-ever-tested-on-last-minute-cyber-monday-deals"
-    ]
-   ]
-  },
-  {
-   "s": "Economics in Tech",
-   "h": "Jeju Semiconductor to invest $19.5 mln in Vietnam chip plant - Theinvestor",
+   "h": "The Jensen Huang and Nvidia controversy: A timeline of the scandal, resignation and congressional probe - Fox Business",
    "t": "",
    "l": [
     [
-     "theinvestor.vn",
-     "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYlp2SUxMM2pYZlRKWW14M2Z6MnF3N3ZQY05TVU9Zd0VNcVQxVEVaNG1VaUFpb0FwRkhaemtzSGRfT0tFdTNBbHV4ZXUzZFlSTzVJMUotYmZlUnBrbUg4dy1EWW1RWmVqVk9BSUdqSGVCV0ZGMHR3Z2ZYbGt4UUUwWDlFUGxVMFNmdXVTSmZJMGxrdE1NZ2xYaQ?oc=5"
+     "foxbusiness.com",
+     "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaXZEdkg2c205UDNYMmU0V29iSFR1VTFmcVdseldyMTNwVGd6czBvSkNsNVZ6dWJFQ2t2cnZrRElmZnFGdGdsQ2ViRjN5R3RCVXlRejBsSTNva25OSkxjZWlYcEhWM1VGU2RnN3JYcWJJSmZKSmtKMUpORElPZjJvWEJOTzB0UTN4NjBfbGVydWF6djFTYUFpUkREWW4zZnBoanlUNE81eXJ2LVNjb2NsWVB1cGt3d19TNlFhSXVDRdIBxAFBVV95cUxOajdDaVA2OFR1YXF6emVxZE1lWVl3UzFCYTQ4ejVFWlhReHZrU2RFdVh4NE1KSS12VmRWSjQ1Q1VRaUVyMU5jbTV5TmhBZFN2VFhwX0dzYlpTLTE1RVFEbklQRno0b2dEMi0xWnhUWldDTFFDX2JYblRsQVBmQ3A3eDJuSjNEQVlMV1FLMS1WNDlXUi1OTjYtRXhoMndVQlJ2WklESDRiajZMRlZTcS14RFdIRjZXdFUzNDljUmU4cGdlUGlF?oc=5"
+    ],
+    [
+     "arstechnica.com",
+     "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/"
+    ],
+    [
+     "theconversation.com",
+     "https://theconversation.com/jensen-huangs-controversial-return-to-nvidia-poses-the-question-whats-the-point-of-a-board-297386"
+    ]
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "s": "Technology",
+   "h": "Cyber Monday is over, but some great deals haven’t ended yet",
+   "t": "Just as Black Friday deals materialized days before the annual shopping bonanza, not every deal has disappeared at once following Cyber Monday.",
+   "l": [
+    [
+     "theverge.com",
+     "https://www.theverge.com/gadgets/1047572/best-cyber-monday-deal-sale-still-available-2026"
+    ],
+    [
+     "arstechnica.com",
+     "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/"
+    ],
+    [
+     "space.com",
+     "https://www.space.com/stargazing/skywatching-kit/beginner-binoculars-are-great-for-exploring-the-night-sky-for-less-only-hours-left-on-these-cyber-monday-deals"
     ]
    ]
   },
   {
    "s": "Space",
-   "h": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
-   "t": "APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+   "h": "Does dark matter leave 'fingerprints' that could reveal the universe's hidden physics?",
+   "t": "Scientists are reconstructing a cosmic crime scene to detect the fingerprints of a very unusual suspect: dark matter, the universe's most ubiquitous.",
    "l": [
     [
-     "science.nasa.gov",
-     "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/"
-    ]
-   ]
-  },
-  {
-   "s": "Research",
-   "h": "Former Philippine President Rodrigo Duterte goes on trial at the ICC – this is why the case is so important",
-   "t": "At a time when international justice is under attack, the case is an important test of the court’s relevance.",
-   "l": [
+     "space.com",
+     "https://www.space.com/astronomy/dark-universe/does-dark-matter-leave-fingerprints-that-could-reveal-the-universes-hidden-physics"
+    ],
     [
-     "theconversation.com",
-     "https://theconversation.com/former-philippine-president-rodrigo-duterte-goes-on-trial-at-the-icc-this-is-why-the-case-is-so-important-296289"
-    ]
-   ]
-  },
-  {
-   "s": "Science",
-   "h": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
-   "t": "A mysterious deep-sea creature has evolved a remarkable cellular structure that houses nutrient-producing bacteria, allowing it to survive in environments almost entirely devoid of oxygen.",
-   "l": [
-    [
-     "sciencedaily.com",
-     "https://www.sciencedaily.com/releases/2026/11/261128014301.htm"
+     "phys.org",
+     "https://phys.org/news/2026-11-dark-periodic-table.html"
     ]
    ]
   },
   {
    "s": "Physics",
-   "h": "Two experiments extend qubit lifetime without repeated error syndrome measurements",
-   "t": "Quantum technologies, systems that process, store or collect data leveraging quantum mechanical effects, may outperform their classical counterparts in some tasks.",
+   "h": "Could gravity ever be flipped? New study suggests it could be possible—in the quantum realm",
+   "t": "Fundamentally, gravity attracts. But what if it could repel? A new paper published Dec. 1 in Physical Review A suggests this could be possible.",
    "l": [
     [
      "phys.org",
-     "https://phys.org/news/2026-11-qubit-lifetime-error-syndrome.html"
+     "https://phys.org/news/2026-12-gravity-flipped-quantum-realm.html"
+    ]
+   ]
+  },
+  {
+   "s": "Economics in Tech",
+   "h": "Is Vanguard's Tech ETF (VGT) a Buy During the Nasdaq Correction? - The Globe and Mail",
+   "t": "",
+   "l": [
+    [
+     "theglobeandmail.com",
+     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdWl1dGtqSWowZElYVzROX0xjM0hjYnkyWTlLcFd1bi1uT3hQT1dZaFBuc2NzWWtFTmJtQUVLdElEZUhnRTVZcFNFRlY2bkc3c3ptS1pIcnI2QUdtUVZOQ2NERm9FN1dRRDVLaWI0U29mb3YwWXNVWUtuZ1JUVXl5M29mWF9sMkhFN3oyVU9fM3NWczc2UW4yMV8tOG9DRWppRXF2X05Fb0RUT09rRkhrVWpOTTFVQ2pIWmJiRWFNRjVTNENETTloUkh3MnVsZ3YtZU93d2FyRFEwcDRBUlB3cTVn?oc=5"
+    ]
+   ]
+  },
+  {
+   "s": "Science",
+   "h": "A star exploded nearly 850 years ago but somehow survived",
+   "t": "Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181.",
+   "l": [
+    [
+     "sciencedaily.com",
+     "https://www.sciencedaily.com/releases/2026/11/261130004243.htm"
+    ]
+   ]
+  },
+  {
+   "s": "Research",
+   "h": "Does Behavior Emerge From Beyond the Physical World?",
+   "t": "The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems. The post Does Behavior Emerge From Beyond the Physical World?",
+   "l": [
+    [
+     "quantamagazine.org",
+     "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/"
     ]
    ]
   }
