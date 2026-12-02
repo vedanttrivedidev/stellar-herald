@@ -1,5 +1,5 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "notify": [
   "Technology",
   "Physics",
@@ -7,20 +7,16 @@
  ],
  "breaking": [
   {
-   "h": "The Jensen Huang and Nvidia controversy: A timeline of the scandal, resignation and congressional probe - Fox Business",
+   "h": "Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96 - Investor's Business Daily",
    "t": "",
    "l": [
     [
-     "foxbusiness.com",
-     "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaXZEdkg2c205UDNYMmU0V29iSFR1VTFmcVdseldyMTNwVGd6czBvSkNsNVZ6dWJFQ2t2cnZrRElmZnFGdGdsQ2ViRjN5R3RCVXlRejBsSTNva25OSkxjZWlYcEhWM1VGU2RnN3JYcWJJSmZKSmtKMUpORElPZjJvWEJOTzB0UTN4NjBfbGVydWF6djFTYUFpUkREWW4zZnBoanlUNE81eXJ2LVNjb2NsWVB1cGt3d19TNlFhSXVDRdIBxAFBVV95cUxOajdDaVA2OFR1YXF6emVxZE1lWVl3UzFCYTQ4ejVFWlhReHZrU2RFdVh4NE1KSS12VmRWSjQ1Q1VRaUVyMU5jbTV5TmhBZFN2VFhwX0dzYlpTLTE1RVFEbklQRno0b2dEMi0xWnhUWldDTFFDX2JYblRsQVBmQ3A3eDJuSjNEQVlMV1FLMS1WNDlXUi1OTjYtRXhoMndVQlJ2WklESDRiajZMRlZTcS14RFdIRjZXdFUzNDljUmU4cGdlUGlF?oc=5"
-    ],
-    [
-     "arstechnica.com",
-     "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/"
+     "investors.com",
+     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRm5SZnozSGV5RlNzNU1UaTNrU2xvSDV3OTdDRkUzRnFlR2pQUU9WQTdTRUplSXZWQXBhaGpOTDFham9DY0l6ZlZIYVdkdkZMZVBZS25ZUzJFam55dUVRX2lwaUlBZEhMX3RuRndobkFTRGlkZV9LVmtfMC1ZSG41TGpiTjU2Vi1LZmNtSzg1dWk5S0RmR2tBcTNya1NmX1pDZlhKdnd5RWtPQ3FOWkJRZkt0MWZfWXRw?oc=5"
     ],
     [
      "theconversation.com",
-     "https://theconversation.com/jensen-huangs-controversial-return-to-nvidia-poses-the-question-whats-the-point-of-a-board-297386"
+     "https://theconversation.com/from-ancient-asia-to-the-ai-age-has-chinas-beauty-stratagem-found-a-new-victim-in-nvidias-jensen-huang-296393"
     ]
    ]
   }
@@ -28,79 +24,67 @@
  "stories": [
   {
    "s": "Technology",
-   "h": "Cyber Monday is over, but some great deals haven’t ended yet",
-   "t": "Just as Black Friday deals materialized days before the annual shopping bonanza, not every deal has disappeared at once following Cyber Monday.",
+   "h": "The Kindle Scribe will clean up your handwriting with a new update",
+   "t": "Amazon announced a major update for the 11-inch Kindle Scribe devices the company introduced last year that includes new ways to navigate features and documents, notetaking upgrades that will appeal to those with sloppy handwriting, and new annotation tools.",
    "l": [
     [
      "theverge.com",
-     "https://www.theverge.com/gadgets/1047572/best-cyber-monday-deal-sale-still-available-2026"
-    ],
-    [
-     "arstechnica.com",
-     "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/"
-    ],
-    [
-     "space.com",
-     "https://www.space.com/stargazing/skywatching-kit/beginner-binoculars-are-great-for-exploring-the-night-sky-for-less-only-hours-left-on-these-cyber-monday-deals"
+     "https://www.theverge.com/tech/1048444/amazon-kindle-scribe-update-2025-clean-up-handwriting-voice-dictation"
     ]
    ]
   },
   {
    "s": "Space",
-   "h": "Does dark matter leave 'fingerprints' that could reveal the universe's hidden physics?",
-   "t": "Scientists are reconstructing a cosmic crime scene to detect the fingerprints of a very unusual suspect: dark matter, the universe's most ubiquitous.",
+   "h": "Can Russia make a lunar comeback in 2028? What to know about the Luna-26 moon mission",
+   "t": "Russia is aiming to return to the moon by the end of the decade with its Luna-26 mission and lunar orbiter.",
    "l": [
     [
      "space.com",
-     "https://www.space.com/astronomy/dark-universe/does-dark-matter-leave-fingerprints-that-could-reveal-the-universes-hidden-physics"
-    ],
-    [
-     "phys.org",
-     "https://phys.org/news/2026-11-dark-periodic-table.html"
-    ]
-   ]
-  },
-  {
-   "s": "Physics",
-   "h": "Could gravity ever be flipped? New study suggests it could be possible—in the quantum realm",
-   "t": "Fundamentally, gravity attracts. But what if it could repel? A new paper published Dec. 1 in Physical Review A suggests this could be possible.",
-   "l": [
-    [
-     "phys.org",
-     "https://phys.org/news/2026-12-gravity-flipped-quantum-realm.html"
-    ]
-   ]
-  },
-  {
-   "s": "Economics in Tech",
-   "h": "Is Vanguard's Tech ETF (VGT) a Buy During the Nasdaq Correction? - The Globe and Mail",
-   "t": "",
-   "l": [
-    [
-     "theglobeandmail.com",
-     "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdWl1dGtqSWowZElYVzROX0xjM0hjYnkyWTlLcFd1bi1uT3hQT1dZaFBuc2NzWWtFTmJtQUVLdElEZUhnRTVZcFNFRlY2bkc3c3ptS1pIcnI2QUdtUVZOQ2NERm9FN1dRRDVLaWI0U29mb3YwWXNVWUtuZ1JUVXl5M29mWF9sMkhFN3oyVU9fM3NWczc2UW4yMV8tOG9DRWppRXF2X05Fb0RUT09rRkhrVWpOTTFVQ2pIWmJiRWFNRjVTNENETTloUkh3MnVsZ3YtZU93d2FyRFEwcDRBUlB3cTVn?oc=5"
+     "https://www.space.com/astronomy/moon/can-russia-make-a-lunar-comeback-in-2028-what-to-know-about-the-luna-26-moon-mission"
     ]
    ]
   },
   {
    "s": "Science",
-   "h": "A star exploded nearly 850 years ago but somehow survived",
-   "t": "Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181.",
+   "h": "The Milky Way appears to stare back at Earth in a stunning cosmic illusion",
+   "t": "A spectacular photograph taken in Brazil captures the Milky Way forming what appears to be a giant cosmic eye. Colorful nebulae and dark dust lanes illuminate the sky above a landscape of white sand dunes and dark lagoons.",
    "l": [
     [
      "sciencedaily.com",
-     "https://www.sciencedaily.com/releases/2026/11/261130004243.htm"
+     "https://www.sciencedaily.com/releases/2026/11/261129061045.htm"
+    ]
+   ]
+  },
+  {
+   "s": "Economics in Tech",
+   "h": "Semiconductor and AI Revolution - pib.gov.in",
+   "t": "",
+   "l": [
+    [
+     "pib.gov.in",
+     "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2RzJwZ2V0b0lyVFc2UnNHUmdjLTJEVmFTNllJVGQwNHM2X3pHMUhjME8zX1FzZU5UV0hrY1lSVndib2YzVkxpVU54RjhKN25NaTdyNjBaYS1IbDU5cmFIZk1PZm9XejNTVjFtbWpDemZqUXp1MFl3?oc=5"
+    ]
+   ]
+  },
+  {
+   "s": "Physics",
+   "h": "New way to coat metal could improve infrastructure, microchips and cancer treatments",
+   "t": "Metal is used in so many aspects of daily life—large projects like buildings and bridges, along with smaller everyday items like electronics and tools, not to mention hidden objects such as medical implants.",
+   "l": [
+    [
+     "phys.org",
+     "https://phys.org/news/2026-12-coat-metal-infrastructure-microchips-cancer.html"
     ]
    ]
   },
   {
    "s": "Research",
-   "h": "Does Behavior Emerge From Beyond the Physical World?",
-   "t": "The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems. The post Does Behavior Emerge From Beyond the Physical World?",
+   "h": "Warren Buffett, titan of the investment world, taught the power of patience in markets",
+   "t": "Buffett showed that success rests on discipline and trust. His death marks the end of an era in capitalism.",
    "l": [
     [
-     "quantamagazine.org",
-     "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/"
+     "theconversation.com",
+     "https://theconversation.com/warren-buffett-titan-of-the-investment-world-taught-the-power-of-patience-in-markets-270073"
     ]
    ]
   }
