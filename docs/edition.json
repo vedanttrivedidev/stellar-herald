@@ -1,46 +1,64 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "notify": [
   "Technology",
   "Physics",
   "Space"
  ],
- "breaking": [
-  {
-   "h": "Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96 - Investor's Business Daily",
-   "t": "",
-   "l": [
-    [
-     "investors.com",
-     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRm5SZnozSGV5RlNzNU1UaTNrU2xvSDV3OTdDRkUzRnFlR2pQUU9WQTdTRUplSXZWQXBhaGpOTDFham9DY0l6ZlZIYVdkdkZMZVBZS25ZUzJFam55dUVRX2lwaUlBZEhMX3RuRndobkFTRGlkZV9LVmtfMC1ZSG41TGpiTjU2Vi1LZmNtSzg1dWk5S0RmR2tBcTNya1NmX1pDZlhKdnd5RWtPQ3FOWkJRZkt0MWZfWXRw?oc=5"
-    ],
-    [
-     "theconversation.com",
-     "https://theconversation.com/from-ancient-asia-to-the-ai-age-has-chinas-beauty-stratagem-found-a-new-victim-in-nvidias-jensen-huang-296393"
-    ]
-   ]
-  }
- ],
+ "breaking": [],
  "stories": [
   {
    "s": "Technology",
-   "h": "The Kindle Scribe will clean up your handwriting with a new update",
-   "t": "Amazon announced a major update for the 11-inch Kindle Scribe devices the company introduced last year that includes new ways to navigate features and documents, notetaking upgrades that will appeal to those with sloppy handwriting, and new annotation tools.",
+   "h": "The iPhone Duo might have more hinge issues",
+   "t": "Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an \"issue\" impacting the inner display and recommending that affected users contact Apple for a replacement for their $1,999 an",
    "l": [
     [
      "theverge.com",
-     "https://www.theverge.com/tech/1048444/amazon-kindle-scribe-update-2025-clean-up-handwriting-voice-dictation"
+     "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs"
+    ]
+   ]
+  },
+  {
+   "s": "Physics",
+   "h": "The making of a record-breaking magnet",
+   "t": "Berkeley Lab researchers built a 6-tesla class, high-temperature superconducting dipole magnet, the strongest of its kind. The achievement offers a new blueprint for developing advanced magnets for high-energy physics research and fusion energy sources.",
+   "l": [
+    [
+     "phys.org",
+     "https://phys.org/news/2026-12-magnet.html"
     ]
    ]
   },
   {
    "s": "Space",
-   "h": "Can Russia make a lunar comeback in 2028? What to know about the Luna-26 moon mission",
-   "t": "Russia is aiming to return to the moon by the end of the decade with its Luna-26 mission and lunar orbiter.",
+   "h": "Apple TV's 'Fraggle Rock: A Christmas Gift' has the Fraggles exploring NASA's Kennedy Space Center (video)",
+   "t": "'I am enjoying my travels in outer space, dazzling new friends with my natural charisma'",
    "l": [
     [
      "space.com",
-     "https://www.space.com/astronomy/moon/can-russia-make-a-lunar-comeback-in-2028-what-to-know-about-the-luna-26-moon-mission"
+     "https://www.space.com/entertainment/space-movies-shows/apple-tvs-fraggle-rock-a-christmas-gift-has-the-fraggles-exploring-nasas-kennedy-space-center-video"
+    ]
+   ]
+  },
+  {
+   "s": "Economics in Tech",
+   "h": "Azim Premji puts $1.5 billion into venture firm to back AI, hardware - Business Standard",
+   "t": "",
+   "l": [
+    [
+     "business-standard.com",
+     "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQS0RCQUJRUHZvOGxILUpNci05OXVmUkN2alFzd3c1VTdyTUhCdGpELVN5SUY2UzhPUkQ4ZjVDa0UtZTZjU0Z1dzAyNjVMZW1GVExPVkRuZ0drak9wMVpsRC10cGx0a1pBY3RwdkdDa0pFTjUtTFM4UU52M251UllvUlZ4YU1pd0RnTDNWWWJLd3llVFpuT3M3YjFPWTc0bFRnUEVZajQ4eUhHNVY4d2VZSTVFeElnTTU1STJ4VHJIcXhXdkp4bTRGMzRpTURlMlJXVWgtc2ZVVVnSAd4BQVVfeXFMTzhiZ2FSQ2w4SDg3bTN1WnJJdVdGb2pQd1hIR0tMTWFHU2psR3hMSmVXOHptU3pzV3N2WVIzWHEwSU1ZWXpncGRHdzNBN25FSDF5Q242UlVtSHZkM0JLTi1WYlhfUTltOG5IaTF2S2xVWEVBUTE2R1N0X0o2QXdaVkxuMjNzUnF5MERYSXptRlkyV2FNUFhhRFN5SFhYbnotQ0p3ZkxEOXotRkdjNlBTTXBfMDFNa2g5azFoTUtLbzJfcGVPdGV4S0hDZkVXNlQ0VE0wbzZwN2JHNlpkY3Jn?oc=5"
+    ]
+   ]
+  },
+  {
+   "s": "Research",
+   "h": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
+   "t": "A widely studied benchmark of fairness and envy cannot always be achieved, mathematicians now know.",
+   "l": [
+    [
+     "quantamagazine.org",
+     "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/"
     ]
    ]
   },
@@ -52,39 +70,6 @@
     [
      "sciencedaily.com",
      "https://www.sciencedaily.com/releases/2026/11/261129061045.htm"
-    ]
-   ]
-  },
-  {
-   "s": "Economics in Tech",
-   "h": "Semiconductor and AI Revolution - pib.gov.in",
-   "t": "",
-   "l": [
-    [
-     "pib.gov.in",
-     "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2RzJwZ2V0b0lyVFc2UnNHUmdjLTJEVmFTNllJVGQwNHM2X3pHMUhjME8zX1FzZU5UV0hrY1lSVndib2YzVkxpVU54RjhKN25NaTdyNjBaYS1IbDU5cmFIZk1PZm9XejNTVjFtbWpDemZqUXp1MFl3?oc=5"
-    ]
-   ]
-  },
-  {
-   "s": "Physics",
-   "h": "New way to coat metal could improve infrastructure, microchips and cancer treatments",
-   "t": "Metal is used in so many aspects of daily life—large projects like buildings and bridges, along with smaller everyday items like electronics and tools, not to mention hidden objects such as medical implants.",
-   "l": [
-    [
-     "phys.org",
-     "https://phys.org/news/2026-12-coat-metal-infrastructure-microchips-cancer.html"
-    ]
-   ]
-  },
-  {
-   "s": "Research",
-   "h": "Warren Buffett, titan of the investment world, taught the power of patience in markets",
-   "t": "Buffett showed that success rests on discipline and trust. His death marks the end of an era in capitalism.",
-   "l": [
-    [
-     "theconversation.com",
-     "https://theconversation.com/warren-buffett-titan-of-the-investment-world-taught-the-power-of-patience-in-markets-270073"
     ]
    ]
   }
