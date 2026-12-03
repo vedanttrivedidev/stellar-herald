@@ -5,71 +5,90 @@
   "Physics",
   "Space"
  ],
- "breaking": [],
+ "breaking": [
+  {
+   "h": "Jensen Huang Returns: Timeline Of The Scandal That Led To Resignation And Comeback - Forbes",
+   "t": "",
+   "l": [
+    [
+     "forbes.com",
+     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ3AxdVI0bU1EdzZTVnNXeGQyTTFPM1IxV2hmVnk3TW1VNVh6d2NvOXNtajFiOEttMHlOVnFYRWpjd3dVMm5GYmFRQlFkMWwyUkJFT2UxckxBRW5JQWktYzJNcEx5bEVQLThkTnRqY2tnb25nUElZaEZHdV9NRDk4c3hEMzQxMHh3cUxmQzBadlFGck5yTzd1N2trd1lVN24xSzRnUi1rNGtXY1g0eVZWMTFTNXNaVHUtUUh6Wl95NHNJNkNHYTRNOGR2TklBaFF2aU1J?oc=5"
+    ]
+   ]
+  }
+ ],
  "stories": [
   {
    "s": "Technology",
-   "h": "The iPhone Duo might have more hinge issues",
-   "t": "Some early iPhone Duo buyers reported cracks to the inner screen that was seemingly due to a hinge problem, with Apple acknowledging an \"issue\" impacting the inner display and recommending that affected users contact Apple for a replacement for their $1,999 an",
+   "h": "Cheaper, better, more efficient? Ford’s next hands-free assist.",
+   "t": "It will show up first in the sub-$30,000 Fathom, then other gas and electric models.",
    "l": [
+    [
+     "arstechnica.com",
+     "https://arstechnica.com/cars/2026/12/cheaper-better-more-efficient-fords-next-hands-free-assist/"
+    ],
     [
      "theverge.com",
-     "https://www.theverge.com/tech/1049165/iphone-duo-hinge-issues-repairs"
-    ]
-   ]
-  },
-  {
-   "s": "Physics",
-   "h": "The making of a record-breaking magnet",
-   "t": "Berkeley Lab researchers built a 6-tesla class, high-temperature superconducting dipole magnet, the strongest of its kind. The achievement offers a new blueprint for developing advanced magnets for high-energy physics research and fusion energy sources.",
-   "l": [
-    [
-     "phys.org",
-     "https://phys.org/news/2026-12-magnet.html"
+     "https://www.theverge.com/transportation/1048673/ford-fathom-latitude-ai-bluecruise-hands-free-driving"
     ]
    ]
   },
   {
    "s": "Space",
-   "h": "Apple TV's 'Fraggle Rock: A Christmas Gift' has the Fraggles exploring NASA's Kennedy Space Center (video)",
-   "t": "'I am enjoying my travels in outer space, dazzling new friends with my natural charisma'",
+   "h": "NASA's Europa Clipper slingshots around Earth today on its way to the Jupiter system",
+   "t": "Europa Clipper will fly by Earth on Thursday (Dec. 3) and test out its instruments ahead of its historic arrival at Jupiter’s moon.",
    "l": [
     [
      "space.com",
-     "https://www.space.com/entertainment/space-movies-shows/apple-tvs-fraggle-rock-a-christmas-gift-has-the-fraggles-exploring-nasas-kennedy-space-center-video"
+     "https://www.space.com/space-exploration/launches-spacecraft/nasas-europa-clipper-slingshots-around-earth-today-on-its-way-to-the-jupiter-system"
+    ],
+    [
+     "sciencedaily.com",
+     "https://www.sciencedaily.com/releases/2026/11/261129061048.htm"
     ]
    ]
   },
   {
    "s": "Economics in Tech",
-   "h": "Azim Premji puts $1.5 billion into venture firm to back AI, hardware - Business Standard",
+   "h": "China's AI Chip Market in Turmoil After U.S. Export Controls Tighten - 조선일보",
    "t": "",
    "l": [
     [
-     "business-standard.com",
-     "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQS0RCQUJRUHZvOGxILUpNci05OXVmUkN2alFzd3c1VTdyTUhCdGpELVN5SUY2UzhPUkQ4ZjVDa0UtZTZjU0Z1dzAyNjVMZW1GVExPVkRuZ0drak9wMVpsRC10cGx0a1pBY3RwdkdDa0pFTjUtTFM4UU52M251UllvUlZ4YU1pd0RnTDNWWWJLd3llVFpuT3M3YjFPWTc0bFRnUEVZajQ4eUhHNVY4d2VZSTVFeElnTTU1STJ4VHJIcXhXdkp4bTRGMzRpTURlMlJXVWgtc2ZVVVnSAd4BQVVfeXFMTzhiZ2FSQ2w4SDg3bTN1WnJJdVdGb2pQd1hIR0tMTWFHU2psR3hMSmVXOHptU3pzV3N2WVIzWHEwSU1ZWXpncGRHdzNBN25FSDF5Q242UlVtSHZkM0JLTi1WYlhfUTltOG5IaTF2S2xVWEVBUTE2R1N0X0o2QXdaVkxuMjNzUnF5MERYSXptRlkyV2FNUFhhRFN5SFhYbnotQ0p3ZkxEOXotRkdjNlBTTXBfMDFNa2g5azFoTUtLbzJfcGVPdGV4S0hDZkVXNlQ0VE0wbzZwN2JHNlpkY3Jn?oc=5"
+     "chosun.com",
+     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeXR4NWNicWYzU2J2anV1bDdhWGttYnNaOEx5WHRPc29lcmNpaGxvdHdZRjV5QVdRbXpoUzBoelJCSjF4bkhPR2E3UUVGdEhNYnpMSDAzcWdma2Vic2pxMVJLSEg2ZUNfT3ZIdmQ3N21vLUFoRkhfSWF3eU9aLWR5aGl2Z2VCUGFO?oc=5"
     ]
    ]
   },
   {
-   "s": "Research",
-   "h": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
-   "t": "A widely studied benchmark of fairness and envy cannot always be achieved, mathematicians now know.",
+   "s": "Physics",
+   "h": "Researchers develop high-gain tunable single-frequency laser amplifier",
+   "t": "A research team led by professor Zhang Tianshu at the Hefei Institutes of Physical Science of the Chinese Academy of Sciences has developed a single-frequency cascaded fiber–Innoslab hybrid laser amplification system.",
    "l": [
     [
-     "quantamagazine.org",
-     "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/"
+     "phys.org",
+     "https://phys.org/news/2026-12-high-gain-tunable-frequency-laser.html"
     ]
    ]
   },
   {
    "s": "Science",
-   "h": "The Milky Way appears to stare back at Earth in a stunning cosmic illusion",
-   "t": "A spectacular photograph taken in Brazil captures the Milky Way forming what appears to be a giant cosmic eye. Colorful nebulae and dark dust lanes illuminate the sky above a landscape of white sand dunes and dark lagoons.",
+   "h": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
+   "t": "Researchers have uncovered compelling evidence that could resolve a decades-old mystery about the crystal structure of solid nitrogen. The discovery supports a long-standing theoretical prediction and sheds new light on the surprising behavior of matter under extreme conditions.",
    "l": [
     [
      "sciencedaily.com",
-     "https://www.sciencedaily.com/releases/2026/11/261129061045.htm"
+     "https://www.sciencedaily.com/releases/2026/11/261129014730.htm"
+    ]
+   ]
+  },
+  {
+   "s": "Research",
+   "h": "Garment workers in Cambodia are feeling the heat from climate change – fashion brands soon will too",
+   "t": "New research shows how climate change is making already poor conditions worse for the factory workers who make our clothes.",
+   "l": [
+    [
+     "theconversation.com",
+     "https://theconversation.com/garment-workers-in-cambodia-are-feeling-the-heat-from-climate-change-fashion-brands-soon-will-too-295335"
     ]
    ]
   }
