@@ -1,5 +1,5 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "notify": [
   "Technology",
   "Physics",
@@ -7,66 +7,77 @@
  ],
  "breaking": [
   {
-   "h": "Jensen Huang Returns: Timeline Of The Scandal That Led To Resignation And Comeback - Forbes",
+   "h": "Congress is fired up about Nvidia. Jensen Huang’s Washington problems are just beginning. - MarketWatch",
    "t": "",
    "l": [
     [
-     "forbes.com",
-     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ3AxdVI0bU1EdzZTVnNXeGQyTTFPM1IxV2hmVnk3TW1VNVh6d2NvOXNtajFiOEttMHlOVnFYRWpjd3dVMm5GYmFRQlFkMWwyUkJFT2UxckxBRW5JQWktYzJNcEx5bEVQLThkTnRqY2tnb25nUElZaEZHdV9NRDk4c3hEMzQxMHh3cUxmQzBadlFGck5yTzd1N2trd1lVN24xSzRnUi1rNGtXY1g0eVZWMTFTNXNaVHUtUUh6Wl95NHNJNkNHYTRNOGR2TklBaFF2aU1J?oc=5"
+     "marketwatch.com",
+     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPajh3cEVoXzJKS3VUWmNHbFlCeTJWVkRPUDF3MlJNUzhHYUxfc2tDMWpyNlF1bHZuYnZTV3BDVFhaVEFVcWNwU3h4TWZKc3pqSlNaOXJvMklHWFVUQ1RhU3lwNHhlRnllLXRqVWFNbWM5RjVpVkRaUkxfSFY2aTVmQUtDb2E5T1JVVWpybUx2V2RQdjIwZVNqZDh4ekpnckhPa1lhWFNhMk5rVUR2MjNkTFY0ODJsMU9fTDBZRlNFdGlWb053OWJIMw?oc=5"
+    ],
+    [
+     "theconversation.com",
+     "https://theconversation.com/from-ancient-asia-to-the-ai-age-has-chinas-beauty-stratagem-found-a-new-victim-in-nvidias-jensen-huang-296393"
     ]
    ]
   }
  ],
  "stories": [
   {
-   "s": "Technology",
-   "h": "Cheaper, better, more efficient? Ford’s next hands-free assist.",
-   "t": "It will show up first in the sub-$30,000 Fathom, then other gas and electric models.",
-   "l": [
-    [
-     "arstechnica.com",
-     "https://arstechnica.com/cars/2026/12/cheaper-better-more-efficient-fords-next-hands-free-assist/"
-    ],
-    [
-     "theverge.com",
-     "https://www.theverge.com/transportation/1048673/ford-fathom-latitude-ai-bluecruise-hands-free-driving"
-    ]
-   ]
-  },
-  {
-   "s": "Space",
-   "h": "NASA's Europa Clipper slingshots around Earth today on its way to the Jupiter system",
-   "t": "Europa Clipper will fly by Earth on Thursday (Dec. 3) and test out its instruments ahead of its historic arrival at Jupiter’s moon.",
-   "l": [
-    [
-     "space.com",
-     "https://www.space.com/space-exploration/launches-spacecraft/nasas-europa-clipper-slingshots-around-earth-today-on-its-way-to-the-jupiter-system"
-    ],
-    [
-     "sciencedaily.com",
-     "https://www.sciencedaily.com/releases/2026/11/261129061048.htm"
-    ]
-   ]
-  },
-  {
    "s": "Economics in Tech",
-   "h": "China's AI Chip Market in Turmoil After U.S. Export Controls Tighten - 조선일보",
+   "h": "Hong Kong Stock Exchange: Hang Seng Falls 0.56% to 22,536.62 for a Third Straight Loss as Banks Slide - BBN Times",
    "t": "",
    "l": [
     [
-     "chosun.com",
-     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeXR4NWNicWYzU2J2anV1bDdhWGttYnNaOEx5WHRPc29lcmNpaGxvdHdZRjV5QVdRbXpoUzBoelJCSjF4bkhPR2E3UUVGdEhNYnpMSDAzcWdma2Vic2pxMVJLSEg2ZUNfT3ZIdmQ3N21vLUFoRkhfSWF3eU9aLWR5aGl2Z2VCUGFO?oc=5"
+     "bbntimes.com",
+     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMS13UGRMeU9yM0ZZaHZyYmNkN2Z1OEd4SEczQUF0WU5RNXZVWFB4bjh2RFF3V01WaHJGX21faGVaVkl3X0JzckZHMlNjb2hlVFFYdlNsd19VM252cTlBX2xtY3ROMENfbExSaGs4bDVpbWNyamRZTGV3NEdhcU9XUjFWWW5XNDEtWG1DNzZ0Wk9YSXRNSFp5OGE0OUZ2MXpBcENLT3hOMGZQYS1zeHhFeHNGQmlLbmJOUGpza3hLUVdJdmFuaXptb09GYnZGbkZ4?oc=5"
     ]
    ]
   },
   {
    "s": "Physics",
-   "h": "Researchers develop high-gain tunable single-frequency laser amplifier",
-   "t": "A research team led by professor Zhang Tianshu at the Hefei Institutes of Physical Science of the Chinese Academy of Sciences has developed a single-frequency cascaded fiber–Innoslab hybrid laser amplification system.",
+   "h": "Tiny liquid-filled 'blisters' give atom-thin channels a form of ionic memory",
+   "t": "Researchers from the National Graphene Institute have directly observed the physical mechanism behind memory behavior in two-dimensional nanochannels, showing that tiny mechanical deformations can control how ions flow through them.",
    "l": [
     [
      "phys.org",
-     "https://phys.org/news/2026-12-high-gain-tunable-frequency-laser.html"
+     "https://phys.org/news/2026-12-tiny-liquid-blisters-atom-thin.html"
+    ]
+   ]
+  },
+  {
+   "s": "Technology",
+   "h": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+   "t": "7 trillion elephant in the room: a potential merger with SpaceX.",
+   "l": [
+    [
+     "theverge.com",
+     "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence"
+    ],
+    [
+     "thestreet.com",
+     "https://news.google.com/rss/articles/CBMihwFBVV95cUxQemp0MnNjNzU3WEFLcmF1RUZQeFFJSEpIbTVDUjB0cDJtN0trM2dEODVhLUhqLWU4ekRJbjFteHRUMldqZlRubVhyemRCWmVIb2oyRWlMYjd2X3BUMzhnbG8zLVJmcjRodkRfLVFWdmdTNThLcXlfZkg2bWdVNl9mWkEzQmdrSVU?oc=5"
+    ]
+   ]
+  },
+  {
+   "s": "Research",
+   "h": "The secret history behind the strategic islands Donald Trump refuses to relinquish",
+   "t": "The US military base on Diego Garcia has been key to Trump’s war on Iran. Now, the British islands in the Indian Ocean face an uncertain future.",
+   "l": [
+    [
+     "theconversation.com",
+     "https://theconversation.com/the-secret-history-behind-the-strategic-islands-donald-trump-refuses-to-relinquish-294247"
+    ]
+   ]
+  },
+  {
+   "s": "Space",
+   "h": "Tiny tardigrades could survive on Mars for 1,000 years, scientists say",
+   "t": "Tardigrades, which are gummy-bear-like microscopic creatures, could persist for a millennium on Mars as long as they face favorable conditions.",
+   "l": [
+    [
+     "space.com",
+     "https://www.space.com/astronomy/mars/tiny-tardigrades-could-survive-on-mars-for-1-000-years-scientists-say"
     ]
    ]
   },
@@ -78,17 +89,6 @@
     [
      "sciencedaily.com",
      "https://www.sciencedaily.com/releases/2026/11/261129014730.htm"
-    ]
-   ]
-  },
-  {
-   "s": "Research",
-   "h": "Garment workers in Cambodia are feeling the heat from climate change – fashion brands soon will too",
-   "t": "New research shows how climate change is making already poor conditions worse for the factory workers who make our clothes.",
-   "l": [
-    [
-     "theconversation.com",
-     "https://theconversation.com/garment-workers-in-cambodia-are-feeling-the-heat-from-climate-change-fashion-brands-soon-will-too-295335"
     ]
    ]
   }
