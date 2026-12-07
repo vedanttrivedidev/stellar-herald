@@ -1,5 +1,5 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "notify": [
   "Technology",
   "Physics",
@@ -9,60 +9,67 @@
  "stories": [
   {
    "s": "Economics in Tech",
-   "h": "2 Artificial Intelligence (AI) Chip Stocks That Could Help Set You Up for Life - The Globe and Mail",
+   "h": "European Midday Briefing: Chip Stocks Fall on AI Doubts - Moomoo",
    "t": "",
    "l": [
     [
-     "theglobeandmail.com",
-     "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOVFJPempWR25lS1dHNUVSY3BVZm85akxXNEJscTlhSXVUckZOc01RblFnLTJuTFA5bjhNVDNfLWR5TEVKWWlQWHZFbFYzazMxUUF0QThmU2xncmkxbHJiazRBeWg5blRkUVhMT1VyRFRwaHB2RV9CcDdwblM4ajZsREZBQzF3RHJITy1hQTlsRVM5WjFSQnpub3dBNXd0WWxSMlF3VGZXRmQ0Wlk0ZTlKa1ZHcFJFaUtiLVFLV2FWanN0aV9lbGxHRXZ0Wi1XSV9weUd6ejFxUEFkcTFnUHl5Q1V5Z0FqTjJLLWZ0Tm5RN01lZlhC?oc=5"
-    ],
-    [
-     "theglobeandmail.com",
-     "https://news.google.com/rss/articles/CBMingJBVV95cUxPQXZueUl2a1pNcy1kYjNxOHZrVTlRVEFZLUdleW9waE00eG9fNGhiXzVZb0NyUnlfVTlZM0d5OXdqdERValMyeHB0TlViY1hyWEdLb1JnTTVkUmJJbnhDd1hvNVlLQ0h1QjY0bnZ2eTJMeUxMNlZwMFQ0cy1JbldILVdSN25VSk1RTjZrREs3MER2akE3T3VwNmVkMG5tNjJkM2t3cTM1c0lyZWxvZWJXdGtncHVhTGFHV2xudjBrck8wVTl6UUM5VFhtMmpkTFpOeG1aVW5SMVFWcUNQNFdPMmdRZjFINGlBQVZvRG9xb2pJRlJybW5vSTBsdGN6Qml4RWNHdUROQzdadHY1dUpaT2o2RHRBYlVGRnNyZi13?oc=5"
+     "moomoo.com",
+     "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcGNzSGpNSWFMM3hIX3VQQVdpVVRiVjlaY3ZsMTBPaFd4cUREbGFUejg4NUsySU5qYnlSc3N1d1oxMHFRT0Q4aFEwSzVuVG8xVDR1NXFsWEZvWHpERVlZOTl0dUZDWUlZdUNFYW5QTDZyRUxlakRTNndQRDZ0dUp0anJHdFJtSzBkeEpfSHl4T21vLU5JNEp5TmxYUGZpVUU?oc=5"
     ]
    ]
   },
   {
-   "s": "Space",
-   "h": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
-   "t": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+   "s": "Physics",
+   "h": "Physicists 'squeeze' the largest object yet into a near-quantum state",
+   "t": "How most things move is bound by the laws of classical physics. But at the scale of individual atoms and smaller, matter begins to follow a different set of rules, not of classical physics, but of quantum mechanics. Where exactly is the line between the two?",
    "l": [
     [
-     "science.nasa.gov",
-     "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/"
-    ]
-   ]
-  },
-  {
-   "s": "Technology",
-   "h": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-   "t": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works.",
-   "l": [
-    [
-     "theverge.com",
-     "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party"
+     "phys.org",
+     "https://phys.org/news/2026-12-physicists-largest-quantum-state.html"
     ]
    ]
   },
   {
    "s": "Science",
-   "h": "Nearly 10,000 patients reveal what really works for knee arthritis pain",
-   "t": "An analysis of 139 clinical trials involving nearly 10,000 people found that knee braces, hydrotherapy, and exercise were the most promising non-drug treatments for knee osteoarthritis.",
+   "h": "Stretching diamonds unlocks a hidden quantum power",
+   "t": "Tiny imperfections in diamonds could become the foundation for a new generation of ultra-sensitive quantum sensors.",
    "l": [
     [
      "sciencedaily.com",
-     "https://www.sciencedaily.com/releases/2026/12/261202040559.htm"
+     "https://www.sciencedaily.com/releases/2026/12/261202080928.htm"
+    ]
+   ]
+  },
+  {
+   "s": "Space",
+   "h": "Uranus and Neptune look like twins, but their origins may be worlds apart",
+   "t": "Uranus and Neptune may look like planetary twins, but their hidden chemistry suggests they have remarkably different origins.",
+   "l": [
+    [
+     "sciencedaily.com",
+     "https://www.sciencedaily.com/releases/2026/12/261201200725.htm"
+    ]
+   ]
+  },
+  {
+   "s": "Technology",
+   "h": "Beyond the Spider-Verse’s first trailer asks what makes Miles a hero",
+   "t": "The first trailer for Spider-Man: Beyond the Spider-Verse has arrived, and instead of focusing on the film's sprawling multiverse of Spider-Men, it's more interested in what happens when Miles Morales meets himself.",
+   "l": [
+    [
+     "theverge.com",
+     "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero"
     ]
    ]
   },
   {
    "s": "Research",
-   "h": "UN finding of likely Israeli war crimes in Lebanon may be non-binding – but that doesn’t mean it isn’t important",
-   "t": "An investigation into violence by Hezbollah and Israel found reasonable grounds to believe war crimes had taken place.",
+   "h": "Netanyahu brought Israel condemnation and isolation. Here’s what a new leader will (and won’t) mean for the region",
+   "t": "Benjamin Netanyahu’s successor Gadi Eisenkot will inherit a polarised nation at odds with the world.",
    "l": [
     [
      "theconversation.com",
-     "https://theconversation.com/un-finding-of-likely-israeli-war-crimes-in-lebanon-may-be-non-binding-but-that-doesnt-mean-it-isnt-important-298121"
+     "https://theconversation.com/netanyahu-brought-israel-condemnation-and-isolation-heres-what-a-new-leader-will-and-wont-mean-for-the-region-298477"
     ]
    ]
   }
