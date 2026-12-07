@@ -1,31 +1,79 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "notify": [
   "Technology",
   "Physics",
   "Space"
  ],
- "breaking": [],
- "stories": [
+ "breaking": [
   {
-   "s": "Economics in Tech",
-   "h": "European Midday Briefing: Chip Stocks Fall on AI Doubts - Moomoo",
+   "h": "Watch Very Possible Nvidia CEO Huang Gets Fired Again, Says Seaport's Goldberg - Bloomberg",
    "t": "",
    "l": [
     [
-     "moomoo.com",
-     "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcGNzSGpNSWFMM3hIX3VQQVdpVVRiVjlaY3ZsMTBPaFd4cUREbGFUejg4NUsySU5qYnlSc3N1d1oxMHFRT0Q4aFEwSzVuVG8xVDR1NXFsWEZvWHpERVlZOTl0dUZDWUlZdUNFYW5QTDZyRUxlakRTNndQRDZ0dUp0anJHdFJtSzBkeEpfSHl4T21vLU5JNEp5TmxYUGZpVUU?oc=5"
+     "bloomberg.com",
+     "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGFTRG5PQ19UWnIwTWVPdUdVUUQ2ckpsTjVnQi1Ua244a1Q0V2haVU9QM0dHWjlTdnpZLW1JdGVxUXhjWmlIcmsxTnlCYWpqTW01OV9FZXBJQnhvZTByYWhZVXJ4WUZmbXRiamxUMnVhclNPT3R1bVFuYXYwWXIxNEk1a2hJMFZacEgteXBucngxNGduaWNrZ3J2NGNLeFY5RzUzZHczbzNjSDNu?oc=5"
+    ]
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "s": "Technology",
+   "h": "Amazon’s Echo Time is back down to its Black Friday price",
+   "t": "Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled devices.",
+   "l": [
+    [
+     "theverge.com",
+     "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale"
     ]
    ]
   },
   {
    "s": "Physics",
-   "h": "Physicists 'squeeze' the largest object yet into a near-quantum state",
-   "t": "How most things move is bound by the laws of classical physics. But at the scale of individual atoms and smaller, matter begins to follow a different set of rules, not of classical physics, but of quantum mechanics. Where exactly is the line between the two?",
+   "h": "How mammals re-engineered their backbones to return to the sea",
+   "t": "The path of evolution is often thought of as a straight line from the oceans onto land. However, for some mammals, time on land was merely a pit stop before their return to water, a move that would bring about major evolutionary change.",
    "l": [
     [
      "phys.org",
-     "https://phys.org/news/2026-12-physicists-largest-quantum-state.html"
+     "https://phys.org/news/2026-12-mammals-backbones-sea.html"
+    ]
+   ]
+  },
+  {
+   "s": "Space",
+   "h": "1st trailer for 'The Simpsons vs. The Future' drops, spoofing 'Avengers: Doomsday' with Homer as Captain America and Bart as Thor (video)",
+   "t": "Homer's Captain America teams up with Bart's Thor for an electrifying parody",
+   "l": [
+    [
+     "space.com",
+     "https://www.space.com/entertainment/space-movies-shows/1st-trailer-for-the-simpsons-vs-the-future-drops-spoofing-avengers-doomsday-with-homer-as-captain-america-and-bart-as-thor-video"
+    ],
+    [
+     "arstechnica.com",
+     "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/"
+    ]
+   ]
+  },
+  {
+   "s": "Economics in Tech",
+   "h": "Forbes Ranks Women Shaping Global AI and Finance - Limapagi",
+   "t": "",
+   "l": [
+    [
+     "limapagi.id",
+     "https://news.google.com/rss/articles/CBMiakFVX3lxTE44bFZRcXhMVzhlbmNlS21seld0NlFiTmgwWDRTVFZUaWRUcENMM0tocDQtRjVsQzFHdURPdmNIWXJ5VFF6MHZiR0NUcTRMbUZGUGpfUV9QbFgxa0t1Z0dkamRkTU85bzlnU3c?oc=5"
+    ]
+   ]
+  },
+  {
+   "s": "Research",
+   "h": "What Can We Learn From the Absurdity of Boltzmann Brains?",
+   "t": "Statistical mechanics suggests that we could be disembodied brains at the end of the universe. Avoiding that conclusion can offer a useful theoretical measuring stick. The post What Can We Learn From the Absurdity of Boltzmann Brains?",
+   "l": [
+    [
+     "quantamagazine.org",
+     "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/"
     ]
    ]
   },
@@ -37,39 +85,6 @@
     [
      "sciencedaily.com",
      "https://www.sciencedaily.com/releases/2026/12/261202080928.htm"
-    ]
-   ]
-  },
-  {
-   "s": "Space",
-   "h": "Uranus and Neptune look like twins, but their origins may be worlds apart",
-   "t": "Uranus and Neptune may look like planetary twins, but their hidden chemistry suggests they have remarkably different origins.",
-   "l": [
-    [
-     "sciencedaily.com",
-     "https://www.sciencedaily.com/releases/2026/12/261201200725.htm"
-    ]
-   ]
-  },
-  {
-   "s": "Technology",
-   "h": "Beyond the Spider-Verse’s first trailer asks what makes Miles a hero",
-   "t": "The first trailer for Spider-Man: Beyond the Spider-Verse has arrived, and instead of focusing on the film's sprawling multiverse of Spider-Men, it's more interested in what happens when Miles Morales meets himself.",
-   "l": [
-    [
-     "theverge.com",
-     "https://www.theverge.com/entertainment/1051110/beyond-the-spider-verses-first-trailer-asks-what-makes-miles-a-hero"
-    ]
-   ]
-  },
-  {
-   "s": "Research",
-   "h": "Netanyahu brought Israel condemnation and isolation. Here’s what a new leader will (and won’t) mean for the region",
-   "t": "Benjamin Netanyahu’s successor Gadi Eisenkot will inherit a polarised nation at odds with the world.",
-   "l": [
-    [
-     "theconversation.com",
-     "https://theconversation.com/netanyahu-brought-israel-condemnation-and-isolation-heres-what-a-new-leader-will-and-wont-mean-for-the-region-298477"
     ]
    ]
   }
