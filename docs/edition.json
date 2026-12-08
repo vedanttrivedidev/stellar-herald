@@ -5,64 +5,57 @@
   "Physics",
   "Space"
  ],
- "breaking": [
-  {
-   "h": "Watch Very Possible Nvidia CEO Huang Gets Fired Again, Says Seaport's Goldberg - Bloomberg",
-   "t": "",
-   "l": [
-    [
-     "bloomberg.com",
-     "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeGFTRG5PQ19UWnIwTWVPdUdVUUQ2ckpsTjVnQi1Ua244a1Q0V2haVU9QM0dHWjlTdnpZLW1JdGVxUXhjWmlIcmsxTnlCYWpqTW01OV9FZXBJQnhvZTByYWhZVXJ4WUZmbXRiamxUMnVhclNPT3R1bVFuYXYwWXIxNEk1a2hJMFZacEgteXBucngxNGduaWNrZ3J2NGNLeFY5RzUzZHczbzNjSDNu?oc=5"
-    ]
-   ]
-  }
- ],
+ "breaking": [],
  "stories": [
   {
-   "s": "Technology",
-   "h": "Amazon’s Echo Time is back down to its Black Friday price",
-   "t": "Amazon has brought back many Black Friday deals on its Echo smart speakers and displays, taking up to 59 percent off the Echo Spot smart alarm clock, the latest Echo Show 8, and other Alexa-enabled devices.",
-   "l": [
-    [
-     "theverge.com",
-     "https://www.theverge.com/gadgets/1051416/amazon-echo-time-smart-alarm-clock-deal-sale"
-    ]
-   ]
-  },
-  {
-   "s": "Physics",
-   "h": "How mammals re-engineered their backbones to return to the sea",
-   "t": "The path of evolution is often thought of as a straight line from the oceans onto land. However, for some mammals, time on land was merely a pit stop before their return to water, a move that would bring about major evolutionary change.",
-   "l": [
-    [
-     "phys.org",
-     "https://phys.org/news/2026-12-mammals-backbones-sea.html"
-    ]
-   ]
-  },
-  {
    "s": "Space",
-   "h": "1st trailer for 'The Simpsons vs. The Future' drops, spoofing 'Avengers: Doomsday' with Homer as Captain America and Bart as Thor (video)",
-   "t": "Homer's Captain America teams up with Bart's Thor for an electrifying parody",
+   "h": "‘We have a working telescope’: NASA chief says the 1st Roman Space Telescope images are amazing — and a big relief",
+   "t": "NASA chief Jared Isaacman said he went through a gamut of emotions in the leadup to the Dec. 7 unveiling of the first science images from the Nancy Grace Roman Space Telescope.",
    "l": [
     [
      "space.com",
-     "https://www.space.com/entertainment/space-movies-shows/1st-trailer-for-the-simpsons-vs-the-future-drops-spoofing-avengers-doomsday-with-homer-as-captain-america-and-bart-as-thor-video"
+     "https://www.space.com/astronomy/we-have-a-working-telescope-nasa-chief-says-the-1st-roman-space-telescope-images-are-amazing-and-a-big-relief"
+    ],
+    [
+     "theverge.com",
+     "https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos"
     ],
     [
      "arstechnica.com",
-     "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/"
+     "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/"
+    ]
+   ]
+  },
+  {
+   "s": "Technology",
+   "h": "Laptops in 2026 are all about the haves and the have-nots",
+   "t": "It's been a weird year for laptops. On one hand, there are incredible levels of competition among manufacturers and chipmakers alike - with a greater wealth of excellent choices than we've seen before.",
+   "l": [
+    [
+     "theverge.com",
+     "https://www.theverge.com/gadgets/1050689/2026-laptops-year-in-review-macbook-neo-windows-pc-nvidia"
     ]
    ]
   },
   {
    "s": "Economics in Tech",
-   "h": "Forbes Ranks Women Shaping Global AI and Finance - Limapagi",
+   "h": "OECD Raises Global Growth Forecast to 3.2% as World Economy Weathers Energy Shock - Spherical Insights",
    "t": "",
    "l": [
     [
-     "limapagi.id",
-     "https://news.google.com/rss/articles/CBMiakFVX3lxTE44bFZRcXhMVzhlbmNlS21seld0NlFiTmgwWDRTVFZUaWRUcENMM0tocDQtRjVsQzFHdURPdmNIWXJ5VFF6MHZiR0NUcTRMbUZGUGpfUV9QbFgxa0t1Z0dkamRkTU85bzlnU3c?oc=5"
+     "sphericalinsights.com",
+     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQWFVY3haaDY5LWx1dEhVeG1uYkFLYjI3VTh2R3E4d19LVXdYemNnaTBGemRVQ3d0aHc2Z25fc2U2M0Jtd2pjcmM2Z1pnaUVPTHpkMTJHYVNOSUJrLUd0enRqZjFRUXR4c05qTWVqY1o5RE5BRnJCeURlZ0dJeEJtQTNfRmVnSEZwQ2E1Y2FKb1NaMU1BMlVsM1p3R1JRVXNxTlNSUEFINEdCOHlEMUtUazRsZXpzN1Frd3FZ?oc=5"
+    ]
+   ]
+  },
+  {
+   "s": "Physics",
+   "h": "New catalyst could make hydrogen fuel cells more powerful and affordable",
+   "t": "Gasoline engines convert only 20% to 30% of their fuel's energy to useful power and also add carbon monoxide to the atmosphere. The rest of the fuel's energy is lost as heat.",
+   "l": [
+    [
+     "phys.org",
+     "https://phys.org/news/2026-12-catalyst-hydrogen-fuel-cells-powerful.html"
     ]
    ]
   },
