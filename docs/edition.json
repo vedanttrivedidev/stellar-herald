@@ -1,5 +1,5 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "notify": [
   "Technology",
   "Physics",
@@ -7,29 +7,73 @@
  ],
  "breaking": [
   {
-   "h": "Harsh: Nvidia “Is Dead Money for Probably the Next Few Quarters,” per Jason Snipe - TIKR.com",
+   "h": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips - CNBC",
    "t": "",
    "l": [
     [
-     "tikr.com",
-     "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWm5jNWRmZGlMZjBmNGpfRlV4dkxUZEI5WkpEY01PTmM4RGZzTHVhNWlYRncxU254MjRuYjRSM1B2dm03al9lR0J2OEZYWGtqWjRkeXEtUldBX0Z3VHkzWDZuaHZyaEgyWnFoQXE1ZERRR2NYck1WTjVHN0NwUzdjeHdBWnpRQVp1eWZac3UyX3pJTGN2Mnh0cUtwOEpmNmp0a0x1OHp1TUdmbVRyZmlkWGVRSm1BNWY0SGZxNGVJaE4yNUR6MERmVUdCQXh0dFUxQjZrcmFDM0VtblFn?oc=5"
+     "cnbc.com",
+     "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zTkh6NUNuOHhrdERhOWQtczZScnRrOGx2Q2ZIcmhQWXREdTNmbV8wUDcwamNUQkotdUtaX210RlVvTXpLdTREME9RaVc0UEE5QnBkYU5XMFBYNGlobW1WTC0ycDU5MHVFZUJTRU9ZbE56VUI0OXZiVXhzZGQ1Z9IBgwFBVV95cUxNOWRfQTRILXVCb0xlSHBubkd5VFljTkhaN0dTbFZfTmN0YlBYYzMtUFVobnZZc2pzaUQ4eXNoMzhsWGRBT00yMEZNOElfWGJ1RTNVd05qX0cxVk1XWFMwU3NGZmp0OXQxSmljZXlrSG5tQm9uR04tY0ZpMGR6RGFjZGV1MA?oc=5"
+    ],
+    [
+     "arstechnica.com",
+     "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/"
     ]
    ]
   }
  ],
  "stories": [
   {
-   "s": "Space",
-   "h": "James Webb reveals the surprisingly rocky past of giant gas planets",
-   "t": "James Webb observations reveal that seven giant exoplanets likely acquired most of their heavier elements by devouring asteroid-like objects. Their atmospheres preserve chemical clues to their formation and dramatic journeys across distant planetary systems billions of years ago.",
+   "s": "Economics in Tech",
+   "h": "From tractor radiators to data center cooling! Samsung aims to transform century-old temperature control manufacturer Modine (MOD.US), investing $14.5 billion to bet on AI liquid cooling. - Moomoo",
+   "t": "",
    "l": [
     [
-     "sciencedaily.com",
-     "https://www.sciencedaily.com/releases/2026/12/261207182456.htm"
-    ],
+     "moomoo.com",
+     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa19Hczhhakg0UXowQ2xWSU9nZjlGbGJvWHp5MEp0WDRCOHNMdkd3YUpSZUtOaGYxRVNzS1QzZHhtS0xtY1JiTmZVQ1lPaUc5eVNkalQ4N0ZuR1lvVUlZX1JETGo0MVhwQ3JpNVZXb2duUllTY2w3dkxLVnEzbC1jclVtcWN1VWtja1paN2FFRjY1RkhxT09vSTM1cnB2ZEpHM2ZkcFhZV2Y?oc=5"
+    ]
+   ]
+  },
+  {
+   "s": "Space",
+   "h": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
+   "t": "APOD Science APOD APOD: 2026 December 10 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+   "l": [
     [
-     "space.com",
-     "https://www.space.com/astronomy/exoplanets/james-webb-space-telescope-reveals-how-the-universes-most-hellish-worlds-are-made"
+     "science.nasa.gov",
+     "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/"
+    ]
+   ]
+  },
+  {
+   "s": "Technology",
+   "h": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out",
+   "t": "Last year, Baseus introduced a dash cam designed to record incidents outside your vehicle while it was left parked and unattended for an extended period of time.",
+   "l": [
+    [
+     "theverge.com",
+     "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered"
+    ]
+   ]
+  },
+  {
+   "s": "Physics",
+   "h": "New absorber unlocks high-performance mid-infrared lasers",
+   "t": "A newly developed vanadium dioxide (VO₂)-based dynamic saturable absorber enables the generation of high-energy, high-peak-power mid-infrared laser pulses at low pump power.",
+   "l": [
+    [
+     "phys.org",
+     "https://phys.org/news/2026-12-absorber-high-mid-infrared-lasers.html"
+    ]
+   ]
+  },
+  {
+   "s": "Research",
+   "h": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+   "t": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go.",
+   "l": [
+    [
+     "quantamagazine.org",
+     "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
     ]
    ]
   },
@@ -41,50 +85,6 @@
     [
      "sciencedaily.com",
      "https://www.sciencedaily.com/releases/2026/12/261208005146.htm"
-    ]
-   ]
-  },
-  {
-   "s": "Economics in Tech",
-   "h": "Taiwan says exports slow in November, as US tightens chip controls - Moneycontrol.com",
-   "t": "",
-   "l": [
-    [
-     "moneycontrol.com",
-     "https://news.google.com/rss/articles/CBMixAFBVV95cUxONjFIRl9TWVpjVHo2MG9nUnlIMGpkVkkxVG4yRXBKZk5PYkNwWnNGRzB1Ulp4UGFsMFdFUHVaVUhzN1NyZ2RFLURpVnZOaGdXRWVOcUsxN2VPX3VLWHNycFRTUzJmeFZ4WGlBLUxJb29ld1U0N3Bhdy1LM0dvQllhU0laOThPVXl0UEhvcVF1UmdVX2xLRnk2MnhGbmtGVlltZzVFSVlVcVhBWktFRzFHVVhBWF9peWFxT2dXSWJYSGljR2000gHEAUFVX3lxTE42MUhGX1NZWmNUejYwb2dSeUgwamRWSTFUbjJFcEpmTk9iQ3Bac0ZHMHVSWnhQYWwwV0VQdVpVSHM3U3JnZEUtRGlWdk5oZ1dFZU5xSzE3ZU9fdUtYc3JwVFNTMmZ4VnhYaUEtTElvb2V3VTQ3cGF3LUszR29CWWFTSVo5OE9VeXRQSG9xUXVSZ1VfbEtGeTYyeEZua0ZWWW1nNUVJWVVxWEFaS0VHMUdVWEFYX2l5YXFPZ1dJYlhIaWNHbTQ?oc=5"
-    ]
-   ]
-  },
-  {
-   "s": "Physics",
-   "h": "A tiny chip creates new colors of light and cracks a longstanding physics problem",
-   "t": "Researchers have created a tiny chip that reliably transforms a single color of laser light into three entirely new colors. An ingenious arrangement of microscopic rings overcomes a longstanding engineering challenge without requiring active tuning or extra heating.",
-   "l": [
-    [
-     "sciencedaily.com",
-     "https://www.sciencedaily.com/releases/2026/12/261208005203.htm"
-    ]
-   ]
-  },
-  {
-   "s": "Technology",
-   "h": "Vinyl in 2026: The state of an unlikely music-industry survivor",
-   "t": "And what do you need if you want to join in on the fun?",
-   "l": [
-    [
-     "arstechnica.com",
-     "https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor/"
-    ]
-   ]
-  },
-  {
-   "s": "Research",
-   "h": "AfD takes power in Saxony: here’s what first far-right victory since 1945 means for Germany and Europe",
-   "t": "The election of an Alternative für Deutschland government in Saxony-Anhalt a watershed moment for German politics.",
-   "l": [
-    [
-     "theconversation.com",
-     "https://theconversation.com/afd-takes-power-in-saxony-heres-what-first-far-right-victory-since-1945-means-for-germany-and-europe-298644"
     ]
    ]
   }
