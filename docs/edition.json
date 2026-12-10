@@ -5,64 +5,60 @@
   "Physics",
   "Space"
  ],
- "breaking": [
-  {
-   "h": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips - CNBC",
-   "t": "",
-   "l": [
-    [
-     "cnbc.com",
-     "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zTkh6NUNuOHhrdERhOWQtczZScnRrOGx2Q2ZIcmhQWXREdTNmbV8wUDcwamNUQkotdUtaX210RlVvTXpLdTREME9RaVc0UEE5QnBkYU5XMFBYNGlobW1WTC0ycDU5MHVFZUJTRU9ZbE56VUI0OXZiVXhzZGQ1Z9IBgwFBVV95cUxNOWRfQTRILXVCb0xlSHBubkd5VFljTkhaN0dTbFZfTmN0YlBYYzMtUFVobnZZc2pzaUQ4eXNoMzhsWGRBT00yMEZNOElfWGJ1RTNVd05qX0cxVk1XWFMwU3NGZmp0OXQxSmljZXlrSG5tQm9uR04tY0ZpMGR6RGFjZGV1MA?oc=5"
-    ],
-    [
-     "arstechnica.com",
-     "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/"
-    ]
-   ]
-  }
- ],
+ "breaking": [],
  "stories": [
   {
    "s": "Economics in Tech",
-   "h": "From tractor radiators to data center cooling! Samsung aims to transform century-old temperature control manufacturer Modine (MOD.US), investing $14.5 billion to bet on AI liquid cooling. - Moomoo",
+   "h": "AWS CFO Says AI Server and Chip Investments Recouped in Under Three Years - 조선일보",
    "t": "",
    "l": [
     [
-     "moomoo.com",
-     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa19Hczhhakg0UXowQ2xWSU9nZjlGbGJvWHp5MEp0WDRCOHNMdkd3YUpSZUtOaGYxRVNzS1QzZHhtS0xtY1JiTmZVQ1lPaUc5eVNkalQ4N0ZuR1lvVUlZX1JETGo0MVhwQ3JpNVZXb2duUllTY2w3dkxLVnEzbC1jclVtcWN1VWtja1paN2FFRjY1RkhxT09vSTM1cnB2ZEpHM2ZkcFhZV2Y?oc=5"
-    ]
-   ]
-  },
-  {
-   "s": "Space",
-   "h": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
-   "t": "APOD Science APOD APOD: 2026 December 10 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
-   "l": [
-    [
-     "science.nasa.gov",
-     "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/"
+     "chosun.com",
+     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU3ZOT1VMSmREb0VrbVU4Zld3VXhFOHFwSDJmUlRQUk4yckNERGN2eUVQWERRcWg0anZBUF9vOXpTMThFV2dyc01aRUtmX1pTQU5NTmZGenhlRG1hNjdOcjZsM1ZfM182Y2lRWVlQMHo2N2xkMTlKN3hhM3RYQ19Oc1dXbG1kSlBw?oc=5"
     ]
    ]
   },
   {
    "s": "Technology",
-   "h": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out",
-   "t": "Last year, Baseus introduced a dash cam designed to record incidents outside your vehicle while it was left parked and unattended for an extended period of time.",
+   "h": "The US needs rare earth minerals. This startup has a cleaner way to get them.",
+   "t": "Alta says it's ready to scale up e-waste process for rare earths used in magnets for consumer gadgets, weapons.",
    "l": [
     [
-     "theverge.com",
-     "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered"
+     "arstechnica.com",
+     "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/"
+    ]
+   ]
+  },
+  {
+   "s": "Space",
+   "h": "China's Tiangong space station photobombs Jupiter | Space photo of the day for Dec. 10, 2026",
+   "t": "An image showing both Tiangong and Jupiter in the night sky \"together,\" captured by astrophotographer Kwan Tam.",
+   "l": [
+    [
+     "space.com",
+     "https://www.space.com/stargazing/astrophotography/chinas-space-station-photobombs-jupiter-space-photo-of-the-day-for-dec-10-2026"
     ]
    ]
   },
   {
    "s": "Physics",
-   "h": "New absorber unlocks high-performance mid-infrared lasers",
-   "t": "A newly developed vanadium dioxide (VO₂)-based dynamic saturable absorber enables the generation of high-energy, high-peak-power mid-infrared laser pulses at low pump power.",
+   "h": "Weak magnetic fields trigger visible changes in frog tadpoles, study finds",
+   "t": "Scientists at the University of Calgary have discovered that weak magnetic fields can change the number of pigment cells around the eyes of frog tadpoles. This provides new evidence for a leading theory behind one of biology's unsolved questions.",
    "l": [
     [
      "phys.org",
-     "https://phys.org/news/2026-12-absorber-high-mid-infrared-lasers.html"
+     "https://phys.org/news/2026-12-weak-magnetic-fields-trigger-visible.html"
+    ]
+   ]
+  },
+  {
+   "s": "Science",
+   "h": "Astronomers discover the first known “disappearing planet”",
+   "t": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor.",
+   "l": [
+    [
+     "sciencedaily.com",
+     "https://www.sciencedaily.com/releases/2026/12/261209060225.htm"
     ]
    ]
   },
@@ -74,17 +70,6 @@
     [
      "quantamagazine.org",
      "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
-    ]
-   ]
-  },
-  {
-   "s": "Science",
-   "h": "One earthquake can trigger another thousands of miles away. Now we may know why",
-   "t": "Scientists have uncovered a potential explanation for how major earthquakes can trigger seismic activity thousands of miles away.",
-   "l": [
-    [
-     "sciencedaily.com",
-     "https://www.sciencedaily.com/releases/2026/12/261208005146.htm"
     ]
    ]
   }
