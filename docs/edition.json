@@ -1,53 +1,83 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "notify": [
   "Technology",
   "Physics",
   "Space"
  ],
- "breaking": [],
- "stories": [
+ "breaking": [
   {
-   "s": "Economics in Tech",
-   "h": "AWS CFO Says AI Server and Chip Investments Recouped in Under Three Years - 조선일보",
+   "h": "Congresswoman Buys Magnificent 7 Stocks, Including Nvidia Before Jensen Huang’s Resignation - Benzinga",
    "t": "",
    "l": [
     [
-     "chosun.com",
-     "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU3ZOT1VMSmREb0VrbVU4Zld3VXhFOHFwSDJmUlRQUk4yckNERGN2eUVQWERRcWg0anZBUF9vOXpTMThFV2dyc01aRUtmX1pTQU5NTmZGenhlRG1hNjdOcjZsM1ZfM182Y2lRWVlQMHo2N2xkMTlKN3hhM3RYQ19Oc1dXbG1kSlBw?oc=5"
+     "benzinga.com",
+     "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcURzRzQ4U29PR1I3cXFvdTRMbUNUX1M1ZGY0a0R1ajllb0VBWU1iaHVhdGplYmhxRjZ5STc4aklraFRsZWUyTU1XUF9yUnlnQ2Q3emg1QjdXM1g1bXE3NUg4MVE5enJCMlJxck9SSGN4dEFyMjZqU09JMEZ3NlRvSThtcFhCeV9PQUllQnhEcF80WFZDVUFyME9pemU2Ql9ncHB6LXlDTW9NTzdwWEJEbzNXWU9vTnBFRmw1djVXNHczdzZwcFE3SjJrMHljdGZoaWZzRjlPV1FVYzg?oc=5"
+    ],
+    [
+     "theverge.com",
+     "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+    ],
+    [
+     "businessinsider.com",
+     "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTGZkYW9mOXZ4S1RSWUdqSjhsUkJMcFNkeG0xcExkOEdvOUFRcmVhY1ZHMjNlMG5TNnZLZmp1ZV9iWU5xS1BacVpydmpYbllvN1ByRWJSV29ULW5pWkNHWDBXbVZ6NzBacy12VFRQa1o3RlJNajJiclJhZmwwTl9aN3E5UlR4U0Z1aTF6OVA4aWRoTG1oQVFqX1ExU3ZPMzQ?oc=5"
+    ]
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "s": "Physics",
+   "h": "X-rays reveal how a protein senses light by slowly unfolding",
+   "t": "In an international collaboration, scientists from National Taiwan University and the European Synchrotron Radiation Facility have followed, in fine time steps, how a cryptochrome, a type of light-sensitive protein, responds to illumination by unfolding.",
+   "l": [
+    [
+     "phys.org",
+     "https://phys.org/news/2026-12-rays-reveal-protein-slowly-unfolding.html"
     ]
    ]
   },
   {
    "s": "Technology",
-   "h": "The US needs rare earth minerals. This startup has a cleaner way to get them.",
-   "t": "Alta says it's ready to scale up e-waste process for rare earths used in magnets for consumer gadgets, weapons.",
+   "h": "The Game Awards 2026: All the biggest news and trailers",
+   "t": "The beginning of December is a time for holiday shopping, prepping for some well-earned time off, and a multihour show full of video game reveals. That’s right, it’s The Game Awards.",
    "l": [
     [
-     "arstechnica.com",
-     "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/"
+     "theverge.com",
+     "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements"
+    ]
+   ]
+  },
+  {
+   "s": "Economics in Tech",
+   "h": "Palantir’s Alex Karp Is Betting Against a Winner-Take-All AI Industry - 24/7 Wall St.",
+   "t": "",
+   "l": [
+    [
+     "247wallst.com",
+     "https://news.google.com/rss/articles/CBMisgFBVV95cUxQV2dHUUlOQ2JrMnNqZ3FDMUNxa3NUTDhnbmFsT0VPMTdBNW5aQm5wSnFEeElYQXRDaEFJTTIzM2FYNGJkX1BaQ21sdF9PanlaVmt6c29YOGxGbml2NS0xVEdHSS1keUkwNDJZc0tNWHJ4NWRWRVZ3OHJJbzV1d2ZzeXY1bTdGRVRvcGk4R2lDUWtPdGMxaFVUSWFVakpKVnZSLVN2UGtWM0Q3VEJJcVYyclVR?oc=5"
     ]
    ]
   },
   {
    "s": "Space",
-   "h": "China's Tiangong space station photobombs Jupiter | Space photo of the day for Dec. 10, 2026",
-   "t": "An image showing both Tiangong and Jupiter in the night sky \"together,\" captured by astrophotographer Kwan Tam.",
+   "h": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
+   "t": "After a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers with scientists on those project teams. Thirty of these papers have volunteers as first authors!",
    "l": [
     [
-     "space.com",
-     "https://www.space.com/stargazing/astrophotography/chinas-space-station-photobombs-jupiter-space-photo-of-the-day-for-dec-10-2026"
+     "science.nasa.gov",
+     "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/"
     ]
    ]
   },
   {
-   "s": "Physics",
-   "h": "Weak magnetic fields trigger visible changes in frog tadpoles, study finds",
-   "t": "Scientists at the University of Calgary have discovered that weak magnetic fields can change the number of pigment cells around the eyes of frog tadpoles. This provides new evidence for a leading theory behind one of biology's unsolved questions.",
+   "s": "Research",
+   "h": "Nobel laureate Francis Halzen on turning Antarctic ice into a cosmic telescope",
+   "t": "Francis Halzen tells The Conversation Weekly podcast about the challenges of building the IceCube Neutrino Observatory at the South Pole.",
    "l": [
     [
-     "phys.org",
-     "https://phys.org/news/2026-12-weak-magnetic-fields-trigger-visible.html"
+     "theconversation.com",
+     "https://theconversation.com/nobel-laureate-francis-halzen-on-turning-antarctic-ice-into-a-cosmic-telescope-298629"
     ]
    ]
   },
@@ -59,17 +89,6 @@
     [
      "sciencedaily.com",
      "https://www.sciencedaily.com/releases/2026/12/261209060225.htm"
-    ]
-   ]
-  },
-  {
-   "s": "Research",
-   "h": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
-   "t": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go.",
-   "l": [
-    [
-     "quantamagazine.org",
-     "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
     ]
    ]
   }
