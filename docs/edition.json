@@ -5,90 +5,79 @@
   "Physics",
   "Space"
  ],
- "breaking": [
-  {
-   "h": "Congresswoman Buys Magnificent 7 Stocks, Including Nvidia Before Jensen Huang’s Resignation - Benzinga",
-   "t": "",
-   "l": [
-    [
-     "benzinga.com",
-     "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcURzRzQ4U29PR1I3cXFvdTRMbUNUX1M1ZGY0a0R1ajllb0VBWU1iaHVhdGplYmhxRjZ5STc4aklraFRsZWUyTU1XUF9yUnlnQ2Q3emg1QjdXM1g1bXE3NUg4MVE5enJCMlJxck9SSGN4dEFyMjZqU09JMEZ3NlRvSThtcFhCeV9PQUllQnhEcF80WFZDVUFyME9pemU2Ql9ncHB6LXlDTW9NTzdwWEJEbzNXWU9vTnBFRmw1djVXNHczdzZwcFE3SjJrMHljdGZoaWZzRjlPV1FVYzg?oc=5"
-    ],
-    [
-     "theverge.com",
-     "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
-    ],
-    [
-     "businessinsider.com",
-     "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTGZkYW9mOXZ4S1RSWUdqSjhsUkJMcFNkeG0xcExkOEdvOUFRcmVhY1ZHMjNlMG5TNnZLZmp1ZV9iWU5xS1BacVpydmpYbllvN1ByRWJSV29ULW5pWkNHWDBXbVZ6NzBacy12VFRQa1o3RlJNajJiclJhZmwwTl9aN3E5UlR4U0Z1aTF6OVA4aWRoTG1oQVFqX1ExU3ZPMzQ?oc=5"
-    ]
-   ]
-  }
- ],
+ "breaking": [],
  "stories": [
   {
-   "s": "Physics",
-   "h": "X-rays reveal how a protein senses light by slowly unfolding",
-   "t": "In an international collaboration, scientists from National Taiwan University and the European Synchrotron Radiation Facility have followed, in fine time steps, how a cryptochrome, a type of light-sensitive protein, responds to illumination by unfolding.",
-   "l": [
-    [
-     "phys.org",
-     "https://phys.org/news/2026-12-rays-reveal-protein-slowly-unfolding.html"
-    ]
-   ]
-  },
-  {
    "s": "Technology",
-   "h": "The Game Awards 2026: All the biggest news and trailers",
-   "t": "The beginning of December is a time for holiday shopping, prepping for some well-earned time off, and a multihour show full of video game reveals. That’s right, it’s The Game Awards.",
+   "h": "Researcher accessed Sam Altman, Bill Gates, and world leaders’ passports after uncovering border control flaws",
+   "t": "A cybersecurity researcher accessed passport details belonging to OpenAI CEO Sam Altman, Bill Gates, Prince Harry and his wife Meghan Markle, along with several other high-profile figures after discovering vulnerabilities across international border control sy",
    "l": [
     [
      "theverge.com",
-     "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements"
-    ]
-   ]
-  },
-  {
-   "s": "Economics in Tech",
-   "h": "Palantir’s Alex Karp Is Betting Against a Winner-Take-All AI Industry - 24/7 Wall St.",
-   "t": "",
-   "l": [
+     "https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws"
+    ],
     [
-     "247wallst.com",
-     "https://news.google.com/rss/articles/CBMisgFBVV95cUxQV2dHUUlOQ2JrMnNqZ3FDMUNxa3NUTDhnbmFsT0VPMTdBNW5aQm5wSnFEeElYQXRDaEFJTTIzM2FYNGJkX1BaQ21sdF9PanlaVmt6c29YOGxGbml2NS0xVEdHSS1keUkwNDJZc0tNWHJ4NWRWRVZ3OHJJbzV1d2ZzeXY1bTdGRVRvcGk4R2lDUWtPdGMxaFVUSWFVakpKVnZSLVN2UGtWM0Q3VEJJcVYyclVR?oc=5"
+     "arstechnica.com",
+     "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/"
     ]
    ]
   },
   {
    "s": "Space",
-   "h": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
-   "t": "After a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers with scientists on those project teams. Thirty of these papers have volunteers as first authors!",
+   "h": "Europa Clipper probe looks back at Earth on its way to Jupiter system | Space photo of the day for Dec. 11, 2026",
+   "t": "NASA's Europa Clipper mission captured these images of Earth during its gravity assist maneuver on Dec. 3, 2026.",
    "l": [
     [
-     "science.nasa.gov",
-     "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/"
+     "space.com",
+     "https://www.space.com/astronomy/earth/europa-clipper-probe-looks-back-at-earth-on-its-way-to-jupiter-system-space-photo-of-the-day-for-dec-11-2026"
+    ],
+    [
+     "sciencedaily.com",
+     "https://www.sciencedaily.com/releases/2026/12/261209235641.htm"
     ]
    ]
   },
   {
    "s": "Research",
-   "h": "Nobel laureate Francis Halzen on turning Antarctic ice into a cosmic telescope",
-   "t": "Francis Halzen tells The Conversation Weekly podcast about the challenges of building the IceCube Neutrino Observatory at the South Pole.",
+   "h": "The AI Avalanche Continues to Sweep Over Math",
+   "t": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory.",
    "l": [
     [
-     "theconversation.com",
-     "https://theconversation.com/nobel-laureate-francis-halzen-on-turning-antarctic-ice-into-a-cosmic-telescope-298629"
+     "quantamagazine.org",
+     "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+    ]
+   ]
+  },
+  {
+   "s": "Economics in Tech",
+   "h": "ArcherMind Technology Rings HKEX Listing Bell: Hong Kong Stock Exchange Continues to Welcome China's Chip Industry Niche Segment Champions - 36Kr",
+   "t": "",
+   "l": [
+    [
+     "eu.36kr.com",
+     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DR2FORFZIbEwydHU5LVVHNEpBVVh4RDZ0V1ZaRHJfS1pEVHhfTlN1ZTJObzh3WjVIYTJiU0RBdnUxMDR0N0tlVUowLVlid0IwanRF?oc=5"
+    ]
+   ]
+  },
+  {
+   "s": "Physics",
+   "h": "New self‑cleaning materials could make solar panels more efficient",
+   "t": "The air around us contains a vast number of dust particles. Many of these accumulate on surfaces. We are reminded of this every time we look through a window that has not been cleaned for some time.",
+   "l": [
+    [
+     "phys.org",
+     "https://phys.org/news/2026-12-selfcleaning-materials-solar-panels-efficient.html"
     ]
    ]
   },
   {
    "s": "Science",
-   "h": "Astronomers discover the first known “disappearing planet”",
-   "t": "Astronomers have discovered the first known “disappearing planet,” a giant, scorching world whose orbit is being dramatically tilted by the gravity of an unseen neighbor.",
+   "h": "Cannabis may be ruining your sleep without you even realizing it",
+   "t": "Cannabis may be doing more harm than good for sleep, according to a decades-long study that linked marijuana use to more fragmented and less efficient sleep. Surprisingly, users generally did not notice the decline in sleep quality detected by wearable monitors.",
    "l": [
     [
      "sciencedaily.com",
-     "https://www.sciencedaily.com/releases/2026/12/261209060225.htm"
+     "https://www.sciencedaily.com/releases/2026/12/261209235648.htm"
     ]
    ]
   }
