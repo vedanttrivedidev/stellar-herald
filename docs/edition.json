@@ -5,60 +5,68 @@
   "Physics",
   "Space"
  ],
- "breaking": [
-  {
-   "h": "The Jensen Shockwave: How Nvidia’s CEO Resignation Threatens to Freeze the AI Startup Ecosystem - Vocal",
-   "t": "",
-   "l": [
-    [
-     "vocal.media",
-     "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeG5Kc2JWYS1IcVdKNDhnVkd6akJWR1pmdjZ2SWFtbGJHZ2RrRGM4UHdhZUdmcmtmRDc1ajZ4RG9SSFNVZ3c0aC03dy1hQ0ZIM0tCOFg1VE9JVlBzRGJPcWZ4eERKWDFqMUlJeVlycXN3d0hraE1FV3FBOTZhazdfVjdMUTJmUGlYQkJGZGpqcG9QTEVKWTZNRG1RaGI2N1hrenR3RWozQnR5SU9pNi1TdGFlVS1ycW8?oc=5"
-    ]
-   ]
-  }
- ],
+ "breaking": [],
  "stories": [
   {
-   "s": "Economics in Tech",
-   "h": "Gap with TSMC has widened to 5 years, says Chinese chip industry veteran - 헤럴드경제",
-   "t": "",
-   "l": [
-    [
-     "mbiz.heraldcorp.com",
-     "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBiUS0xck90YWpzWGYzWUxhWkg1M1hsc2lFUFhBUGdyWmExaWNrRTJYeXIyUmZTQ3pjNGttUUZCNXhhRjlrZXBwa2V5U2hiMzk2OXJMS3JhVQ?oc=5"
-    ]
-   ]
-  },
-  {
    "s": "Space",
-   "h": "APOD: 2026 December 12 – Phaethon’s Brood",
-   "t": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+   "h": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
+   "t": "NASA’s Roman Space Telescope has unveiled the spectacular wreckage of an ongoing galactic merger, revealing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole.",
    "l": [
     [
-     "science.nasa.gov",
-     "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/"
-    ]
-   ]
-  },
-  {
-   "s": "Physics",
-   "h": "How drones could help monitor livestock",
-   "t": "Keeping track of every animal in a large flock of sheep can be challenging, particularly when the animals graze across extensive or difficult-to-access areas.",
-   "l": [
+     "sciencedaily.com",
+     "https://www.sciencedaily.com/releases/2026/12/261212012815.htm"
+    ],
     [
-     "phys.org",
-     "https://phys.org/news/2026-12-drones-livestock.html"
+     "space.com",
+     "https://www.space.com/astronomy/processing-a-10-billion-pixel-picture-how-the-roman-space-telescopes-gorgeous-images-are-made"
+    ],
+    [
+     "sciencedaily.com",
+     "https://www.sciencedaily.com/releases/2026/12/261212012807.htm"
     ]
    ]
   },
   {
    "s": "Technology",
-   "h": "Google’s SynthID Detector is checking for C2PA metadata now",
-   "t": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made.",
+   "h": "Why the SpaceX-Tesla merger fell apart",
+   "t": "Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla.",
    "l": [
     [
      "theverge.com",
-     "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+     "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart"
+    ]
+   ]
+  },
+  {
+   "s": "Economics in Tech",
+   "h": "Goldman Sachs report flags India AI adoption and value capture challenges - TechGig",
+   "t": "",
+   "l": [
+    [
+     "techgig.com",
+     "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQX3BvaWU5YmVNYkdTTEpzRkZ2SU1zV1JGNm50anl2MnNuV215eGNHY0dRS3FtMTY1NTdSOUdFTmtIRTNMOHc2QXBpUTc0TDFUMGtrM0Zsc2xDaEhnSUdHQ2tWekdVcl9pSEdmNV9XY29NQjdtempUOUZsRDR5SVZoaG4zdEZ0UWhGQlhNVFlSWE1vRHFKTGtKcm80OGZQRDg1UG0xemNvQ25ibnZGaHJRZEtlUGt1Mlh0SDVyRDlwMTc2UUNRRlB6VzRYMnBDTDd4Y3d4bzFOWkhCZF9WdTZ3eXFfNkZHa3RNNUlpbWp30gG-AUFVX3lxTE0yZGdTNWFFdHRGLWprOVAtN2otbmhXR0lBemRhVmM2RmhqbWEtSmtHemMxVHdfaFJvSEhIM0NKV3BqbWV0N0tnT0ZKZ1lLZXZzbHNfd0VlbWwwR0hjZkhwSFZDT0FENEM2QnVlbjB2dGtQTWMybzQ1dDhPeDhhOTFNWnhvRU9jY3ZoVklSeUV4ZDFfSU9zaDBJbC0yZHlhVFhYdHZmNzVKUDd0Q3h0cnF2eTFJb1Rva1p5RkIyS0E?oc=5"
+    ]
+   ]
+  },
+  {
+   "s": "Physics",
+   "h": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
+   "t": "Physicists have found their strongest evidence yet for an exceptionally rare Higgs boson decay that could help unlock the secrets of how fundamental particles acquire mass.",
+   "l": [
+    [
+     "sciencedaily.com",
+     "https://www.sciencedaily.com/releases/2026/12/261210215141.htm"
+    ]
+   ]
+  },
+  {
+   "s": "Science",
+   "h": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
+   "t": "Physicists have found their strongest evidence yet for an exceptionally rare Higgs boson decay that could help unlock the secrets of how fundamental particles acquire mass.",
+   "l": [
+    [
+     "sciencedaily.com",
+     "https://www.sciencedaily.com/releases/2026/12/261210215141.htm"
     ]
    ]
   },
@@ -70,17 +78,6 @@
     [
      "quantamagazine.org",
      "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
-    ]
-   ]
-  },
-  {
-   "s": "Science",
-   "h": "Cannabis may be ruining your sleep without you even realizing it",
-   "t": "Cannabis may be doing more harm than good for sleep, according to a decades-long study that linked marijuana use to more fragmented and less efficient sleep. Surprisingly, users generally did not notice the decline in sleep quality detected by wearable monitors.",
-   "l": [
-    [
-     "sciencedaily.com",
-     "https://www.sciencedaily.com/releases/2026/12/261209235648.htm"
     ]
    ]
   }
