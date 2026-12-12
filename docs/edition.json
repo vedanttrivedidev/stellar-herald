@@ -1,39 +1,64 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "notify": [
   "Technology",
   "Physics",
   "Space"
  ],
- "breaking": [],
- "stories": [
+ "breaking": [
   {
-   "s": "Technology",
-   "h": "Researcher accessed Sam Altman, Bill Gates, and world leaders’ passports after uncovering border control flaws",
-   "t": "A cybersecurity researcher accessed passport details belonging to OpenAI CEO Sam Altman, Bill Gates, Prince Harry and his wife Meghan Markle, along with several other high-profile figures after discovering vulnerabilities across international border control sy",
+   "h": "The Jensen Shockwave: How Nvidia’s CEO Resignation Threatens to Freeze the AI Startup Ecosystem - Vocal",
+   "t": "",
    "l": [
     [
-     "theverge.com",
-     "https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws"
-    ],
+     "vocal.media",
+     "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeG5Kc2JWYS1IcVdKNDhnVkd6akJWR1pmdjZ2SWFtbGJHZ2RrRGM4UHdhZUdmcmtmRDc1ajZ4RG9SSFNVZ3c0aC03dy1hQ0ZIM0tCOFg1VE9JVlBzRGJPcWZ4eERKWDFqMUlJeVlycXN3d0hraE1FV3FBOTZhazdfVjdMUTJmUGlYQkJGZGpqcG9QTEVKWTZNRG1RaGI2N1hrenR3RWozQnR5SU9pNi1TdGFlVS1ycW8?oc=5"
+    ]
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "s": "Economics in Tech",
+   "h": "Gap with TSMC has widened to 5 years, says Chinese chip industry veteran - 헤럴드경제",
+   "t": "",
+   "l": [
     [
-     "arstechnica.com",
-     "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/"
+     "mbiz.heraldcorp.com",
+     "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBiUS0xck90YWpzWGYzWUxhWkg1M1hsc2lFUFhBUGdyWmExaWNrRTJYeXIyUmZTQ3pjNGttUUZCNXhhRjlrZXBwa2V5U2hiMzk2OXJMS3JhVQ?oc=5"
     ]
    ]
   },
   {
    "s": "Space",
-   "h": "Europa Clipper probe looks back at Earth on its way to Jupiter system | Space photo of the day for Dec. 11, 2026",
-   "t": "NASA's Europa Clipper mission captured these images of Earth during its gravity assist maneuver on Dec. 3, 2026.",
+   "h": "APOD: 2026 December 12 – Phaethon’s Brood",
+   "t": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
    "l": [
     [
-     "space.com",
-     "https://www.space.com/astronomy/earth/europa-clipper-probe-looks-back-at-earth-on-its-way-to-jupiter-system-space-photo-of-the-day-for-dec-11-2026"
-    ],
+     "science.nasa.gov",
+     "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/"
+    ]
+   ]
+  },
+  {
+   "s": "Physics",
+   "h": "How drones could help monitor livestock",
+   "t": "Keeping track of every animal in a large flock of sheep can be challenging, particularly when the animals graze across extensive or difficult-to-access areas.",
+   "l": [
     [
-     "sciencedaily.com",
-     "https://www.sciencedaily.com/releases/2026/12/261209235641.htm"
+     "phys.org",
+     "https://phys.org/news/2026-12-drones-livestock.html"
+    ]
+   ]
+  },
+  {
+   "s": "Technology",
+   "h": "Google’s SynthID Detector is checking for C2PA metadata now",
+   "t": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made.",
+   "l": [
+    [
+     "theverge.com",
+     "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
     ]
    ]
   },
@@ -45,28 +70,6 @@
     [
      "quantamagazine.org",
      "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
-    ]
-   ]
-  },
-  {
-   "s": "Economics in Tech",
-   "h": "ArcherMind Technology Rings HKEX Listing Bell: Hong Kong Stock Exchange Continues to Welcome China's Chip Industry Niche Segment Champions - 36Kr",
-   "t": "",
-   "l": [
-    [
-     "eu.36kr.com",
-     "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5DR2FORFZIbEwydHU5LVVHNEpBVVh4RDZ0V1ZaRHJfS1pEVHhfTlN1ZTJObzh3WjVIYTJiU0RBdnUxMDR0N0tlVUowLVlid0IwanRF?oc=5"
-    ]
-   ]
-  },
-  {
-   "s": "Physics",
-   "h": "New self‑cleaning materials could make solar panels more efficient",
-   "t": "The air around us contains a vast number of dust particles. Many of these accumulate on surfaces. We are reminded of this every time we look through a window that has not been cleaned for some time.",
-   "l": [
-    [
-     "phys.org",
-     "https://phys.org/news/2026-12-selfcleaning-materials-solar-panels-efficient.html"
     ]
    ]
   },
