@@ -1,5 +1,5 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "notify": [
   "Technology",
   "Physics",
@@ -8,76 +8,57 @@
  "breaking": [],
  "stories": [
   {
-   "s": "Space",
-   "h": "NASA’s Roman Space Telescope reveals the stunning aftermath of a galactic collision",
-   "t": "NASA’s Roman Space Telescope has unveiled the spectacular wreckage of an ongoing galactic merger, revealing streams of displaced stars, a torn-apart dwarf galaxy, and an active supermassive black hole.",
+   "s": "Economics in Tech",
+   "h": "Beijing Warns U.S. AI Spending Reversal Could Hit Chinese Exports and Markets - BigGo Finance",
+   "t": "",
    "l": [
     [
-     "sciencedaily.com",
-     "https://www.sciencedaily.com/releases/2026/12/261212012815.htm"
-    ],
-    [
-     "space.com",
-     "https://www.space.com/astronomy/processing-a-10-billion-pixel-picture-how-the-roman-space-telescopes-gorgeous-images-are-made"
-    ],
-    [
-     "sciencedaily.com",
-     "https://www.sciencedaily.com/releases/2026/12/261212012807.htm"
+     "finance.biggo.com",
+     "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NdmFrcXJtUjRERFlPdjhBTWNnTDZLZDV3cXBueEpnOEdvZ3BnaXJ6S01Tc0lqd2hyMjZpaWlneE1oU1ZZV2l2VVdiWDNaSThIb2VXMlhweTQ1ZVJSSDc2Z3FYYUJlMGJJb0dndFV5andXZkFNVkE?oc=5"
     ]
    ]
   },
   {
    "s": "Technology",
-   "h": "Why the SpaceX-Tesla merger fell apart",
-   "t": "Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla.",
+   "h": "Why I’m returning the hottest cameras of the year",
+   "t": "Last weekend, I put 2026's hottest new cameras to the ultimate test - a kids' ballet recital. Can you really call yourself a techy parent until you've fought for grainy footage of tutu-wearing 6-year-olds in a poorly lit auditorium?",
    "l": [
     [
      "theverge.com",
-     "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart"
+     "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins"
     ]
    ]
   },
   {
-   "s": "Economics in Tech",
-   "h": "Goldman Sachs report flags India AI adoption and value capture challenges - TechGig",
-   "t": "",
+   "s": "Space",
+   "h": "Time itself may have a tiny flaw that no clock can escape",
+   "t": "Physicists have uncovered a surprising possibility: time itself may be inherently uncertain. Two unconventional quantum theories suggest that tiny fluctuations in spacetime could impose a fundamental limit on the precision of even the most perfect clock imaginable.",
    "l": [
     [
-     "techgig.com",
-     "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQX3BvaWU5YmVNYkdTTEpzRkZ2SU1zV1JGNm50anl2MnNuV215eGNHY0dRS3FtMTY1NTdSOUdFTmtIRTNMOHc2QXBpUTc0TDFUMGtrM0Zsc2xDaEhnSUdHQ2tWekdVcl9pSEdmNV9XY29NQjdtempUOUZsRDR5SVZoaG4zdEZ0UWhGQlhNVFlSWE1vRHFKTGtKcm80OGZQRDg1UG0xemNvQ25ibnZGaHJRZEtlUGt1Mlh0SDVyRDlwMTc2UUNRRlB6VzRYMnBDTDd4Y3d4bzFOWkhCZF9WdTZ3eXFfNkZHa3RNNUlpbWp30gG-AUFVX3lxTE0yZGdTNWFFdHRGLWprOVAtN2otbmhXR0lBemRhVmM2RmhqbWEtSmtHemMxVHdfaFJvSEhIM0NKV3BqbWV0N0tnT0ZKZ1lLZXZzbHNfd0VlbWwwR0hjZkhwSFZDT0FENEM2QnVlbjB2dGtQTWMybzQ1dDhPeDhhOTFNWnhvRU9jY3ZoVklSeUV4ZDFfSU9zaDBJbC0yZHlhVFhYdHZmNzVKUDd0Q3h0cnF2eTFJb1Rva1p5RkIyS0E?oc=5"
+     "sciencedaily.com",
+     "https://www.sciencedaily.com/releases/2026/12/261212222916.htm"
     ]
    ]
   },
   {
    "s": "Physics",
-   "h": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
-   "t": "Physicists have found their strongest evidence yet for an exceptionally rare Higgs boson decay that could help unlock the secrets of how fundamental particles acquire mass.",
+   "h": "Time itself may have a tiny flaw that no clock can escape",
+   "t": "Physicists have uncovered a surprising possibility: time itself may be inherently uncertain. Two unconventional quantum theories suggest that tiny fluctuations in spacetime could impose a fundamental limit on the precision of even the most perfect clock imaginable.",
    "l": [
     [
      "sciencedaily.com",
-     "https://www.sciencedaily.com/releases/2026/12/261210215141.htm"
+     "https://www.sciencedaily.com/releases/2026/12/261212222916.htm"
     ]
    ]
   },
   {
    "s": "Science",
-   "h": "A one-in-5,000 higgs boson decay could reveal a fundamental secret of nature",
-   "t": "Physicists have found their strongest evidence yet for an exceptionally rare Higgs boson decay that could help unlock the secrets of how fundamental particles acquire mass.",
+   "h": "Time itself may have a tiny flaw that no clock can escape",
+   "t": "Physicists have uncovered a surprising possibility: time itself may be inherently uncertain. Two unconventional quantum theories suggest that tiny fluctuations in spacetime could impose a fundamental limit on the precision of even the most perfect clock imaginable.",
    "l": [
     [
      "sciencedaily.com",
-     "https://www.sciencedaily.com/releases/2026/12/261210215141.htm"
-    ]
-   ]
-  },
-  {
-   "s": "Research",
-   "h": "The AI Avalanche Continues to Sweep Over Math",
-   "t": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory.",
-   "l": [
-    [
-     "quantamagazine.org",
-     "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/"
+     "https://www.sciencedaily.com/releases/2026/12/261212222916.htm"
     ]
    ]
   }
