@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-16",
  "notify": [
   "Technology",
   "Physics",
@@ -7,55 +7,81 @@
  ],
  "breaking": [
   {
-   "h": "Congressman Sold Nvidia Stock the Day Jensen Huang Resigned, May Have Lost 30% - Yahoo Finance",
+   "h": "Happy NVIDIA Dead Cat Bounce Day To All Who Celebrate - Talking Points Memo",
    "t": "",
    "l": [
     [
-     "finance.yahoo.com",
-     "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQm5kQ3dkRTJoZmZYZFZXUUhvRUhEV2c2Q2hQT2w4VHY3MzRpcVJVY2ZBbjdIVFJUN1RTSFVTZ3JXV2Z2NkVtNFB3MkE1Zjdpa3ltZWc1bFptaHpxdHliM3hBR3dPbGZJdk1QWTlSWFJwTjh1U0c4QVRLLVJwekVjanQ2TERnQjdzbF80N2JDaHNwRlh2cTFCZTVFeWg3N0k?oc=5"
-    ],
-    [
-     "finance.yahoo.com",
-     "https://news.google.com/rss/articles/CBMilAFBVV95cUxORjRPOVM3aTZKSTF3NWNGX3NFaDZQVFAwZkFRa2JqVzA0ZF9ZLUdsMWpmcDBGYkExSGw1YzNMZHBIdjZsRTZmYnRuZkZFY09DZnlNZVJoMGt5SU9ESkZxaVM0QTNKWmFNeERXZFhrMS1fbFdqZVkzaDkzWXF5ejZ6eUU0R1pPWTBNUGNvZWhhdDVMcFBX?oc=5"
-    ],
-    [
-     "theconversation.com",
-     "https://theconversation.com/from-ancient-asia-to-the-ai-age-has-chinas-beauty-stratagem-found-a-new-victim-in-nvidias-jensen-huang-296393"
+     "talkingpointsmemo.com",
+     "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWVlCSk01WGRiRkdhckJJWnp4UGx5VjFkUHVDUWo0Tmc5b3VTX2RhQUlHNzRpZzRpTzRFOVR3alZIclYxenlfaDZOdkZXYXN1M2U3S3NzN0R1Q2dkMlBWV1NQNF8ydDdpYTBmc09xS2ZlV1QxZ0hmQndDM3l2RnpSTDVSM3huVUhsOEphdm5oTVJ4dTFn?oc=5"
     ]
    ]
   }
  ],
  "stories": [
   {
-   "s": "Technology",
-   "h": "The PlayStation 5 and PS5 Pro are back in stock (update: sold out)",
-   "t": "Editor’s note: Both consoles have sold out at Amazon, so we’re hanging the sign. We’ll keep our eyes out for any other restocks ahead of the holidays. Sony’s PlayStation 5 has been very difficult to find in stock this season.",
+   "s": "Space",
+   "h": "NASA's next-generation Roman Space Telescope arrives at its orbital parking spot to start unveiling the cosmos",
+   "t": "Fresh off the rush of its incredible first images, NASA's latest space telescope has reached its deep-space destination.",
    "l": [
     [
-     "theverge.com",
-     "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026"
+     "space.com",
+     "https://www.space.com/astronomy/nasas-next-generation-roman-space-telescope-arrives-at-its-orbital-parking-spot-to-start-unveiling-the-cosmos"
+    ],
+    [
+     "sciencedaily.com",
+     "https://www.sciencedaily.com/releases/2026/12/261212012822.htm"
+    ]
+   ]
+  },
+  {
+   "s": "Technology",
+   "h": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
+   "t": "Cases of the parasitic flies have tripled since the start of November.",
+   "l": [
+    [
+     "arstechnica.com",
+     "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/"
+    ]
+   ]
+  },
+  {
+   "s": "Physics",
+   "h": "Reading spin waves with simple circuits improves computing while cutting measurements",
+   "t": "A joint research team from NIMS and Tokyo University of Science developed spectral dynamics reservoir computing (SDRC), a new approach that achieves both higher performance and simpler circuitry in physical reservoir computing, which is a type of AI that uses",
+   "l": [
+    [
+     "phys.org",
+     "https://phys.org/news/2026-12-simple-circuits.html"
     ]
    ]
   },
   {
    "s": "Economics in Tech",
-   "h": "UAE's $1.4 trillion US investment deal has exceeded first-year targets, says Yousef Al Otaiba - The National",
+   "h": "Dow Drops 640 Points as Nvidia Slip Weighs on Blue Chips - Briefs Finance",
    "t": "",
    "l": [
     [
-     "thenationalnews.com",
-     "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZi01Y1BaRndLSTVZMkhnOHZtcWZUWnRLS05zRTlnX0JuZ2l2LWIyak42YVk4RVE4U3RfTlJycU8yN0NqSkJkeWZQeUVtTWFjUEltamxRdVJUTUJiYmY2QWs5dk1Jc1JMUlplOW0xMHJ6Y3d1U25RRGFaWW1WeEhaWVpTbS1hZkxwVnR4cGFQU2hGVUY5S3NOZnFWQ1oyNnd2czBid2gxSjl6blg0dEhlRGlQWGhLRFFCelpEcjRsam1rZzhSUGhOYU5Gc1FmVlYzaDZBUGw2NjlxUQ?oc=5"
+     "briefs.co",
+     "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdHRwLXBTT0R5UVhLWVkzeUhtelQzLUpYZkUzU3BqMHJ1YTlsVlFfR1JCeldER05QX2ZtM2xHdm1zSHZ2V3BpaldEUThjRnlNV2lJb0xtN3UteWNMRFRsaFpBc0NrR0t0dk9WVTR1QlJXc2hDLU1XcjRiZGtPc2s1NGxDM0VkRmhyREhocw?oc=5"
+    ],
+    [
+     "finance.yahoo.com",
+     "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVXZVVFZhZ2NDdlQ0NlRfaTZHMzFqYk1rakF5MDNDa0VvTnU2ZVFmbUVJaWRUU29KUzhWSF9wTTBIY191NWF3dTBFdF9sd1hXbmZnR2xQQ3plVmIwUFZWbFh6YzJiNUdMNUhvb2daQ04tU1lDUTcyeXpPeWdLTGMyVmMyaE5PWVpGT0tnNXRTWGx5SGwzWTB2RVpVTnBLcE9pM3gybzQzY29wWkRuWVktY0NmbkVUYkZ1NGpsZUVCTQ?oc=5"
+    ],
+    [
+     "finance.yahoo.com",
+     "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSDdNY3BHeFhxekNhek5UbkpCNFdJblB1cHRSelhCaU90TExkcGlmeVZWQWRPM2x2cnRWU2NORUVqbnNYNm9FUDl6ek5EdGVrWnVmdDRPNk1qOHYxWWNDR3NMWnljTlEyZ1BaNTRIemwtZHJkdWd2cVhuM2plaWNUejdoZ0tfdW9OSkh5b3EwMFMwRlAy?oc=5"
     ]
    ]
   },
   {
-   "s": "Space",
-   "h": "Sprawling panorama reveals Curiosity's big year on Mars | Space photo of the day for Dec. 14, 2026",
-   "t": "A panorama of Mars' \"Mishe Mokwa\" captured by NASA's Curiosity rover.",
+   "s": "Science",
+   "h": "A scorpion the size of a coffee table roamed Earth before trees existed",
+   "t": "Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years. The enormous creature lived 415 million years ago, before trees had even evolved.",
    "l": [
     [
-     "space.com",
-     "https://www.space.com/space-exploration/mars-rovers/sprawling-panorama-reveals-curiositys-big-year-on-mars-space-photo-of-the-day-for-dec-14-2026"
+     "sciencedaily.com",
+     "https://www.sciencedaily.com/releases/2026/12/261214203434.htm"
     ]
    ]
   },
@@ -67,28 +93,6 @@
     [
      "quantamagazine.org",
      "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/"
-    ]
-   ]
-  },
-  {
-   "s": "Physics",
-   "h": "How milliseconds become decades: New model explains epigenetic aging",
-   "t": "Aging is a complex process that happens on very different timescales. Chemical changes in DNA, known as DNA methylation, play an important role. This methylation alters DNA through enzyme binding on a millisecond timescale.",
-   "l": [
-    [
-     "phys.org",
-     "https://phys.org/news/2026-12-milliseconds-decades-epigenetic-aging.html"
-    ]
-   ]
-  },
-  {
-   "s": "Science",
-   "h": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
-   "t": "A hidden planet up to twice Earth’s mass could be lurking in the distant outskirts of our Solar System. Computer simulations suggest that this hypothetical world, named Planet X2, could explain the bizarre orbits of icy objects far beyond Neptune.",
-   "l": [
-    [
-     "sciencedaily.com",
-     "https://www.sciencedaily.com/releases/2026/12/261214013817.htm"
     ]
    ]
   }
