@@ -1,5 +1,5 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "notify": [
   "Technology",
   "Physics",
@@ -8,65 +8,72 @@
  "breaking": [],
  "stories": [
   {
-   "s": "Space",
-   "h": "NASA's Roman Space Telescope could solve a mystery that the JWST couldn't: the universe's mysterious Little Red Dots",
-   "t": "You may have heard there is a new space telescope on the block, the Nancy Grace Roman Space Telescope, and astronomers think it could be the key to solving the James Webb Space Telescope's Little Red Dots..",
+   "s": "Economics in Tech",
+   "h": "Nvidia offers Amazon year-long payment window for AI chips - ET CIO SEA",
+   "t": "",
    "l": [
     [
-     "space.com",
-     "https://www.space.com/astronomy/james-webb-space-telescope/nasas-roman-space-telescope-could-solve-a-mystery-that-the-jwst-couldnt-the-universes-mysterious-little-red-dots"
-    ],
-    [
-     "sciencedaily.com",
-     "https://www.sciencedaily.com/releases/2026/12/261212012822.htm"
-    ],
-    [
-     "sciencedaily.com",
-     "https://www.sciencedaily.com/releases/2026/12/261212012812.htm"
+     "ciosea.economictimes.indiatimes.com",
+     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOX3RjOVliTnlfZk9YNzZwNjBzNHlIakxDZGxDN0FGRzhQNmNBdU5kOTVzWDZ5V1VtNllicEZlcmNtQmRQbm05RnFqbTRmWUtqdU1LUGdIT2xlbjhVSnpOQzZPSlJDWjZCVnZLX1dRQ09lSkI0eDNmSHFaSnNyMjJSUVdxQllWeUF3YVFVbUNaUG5BTWhFM0doa05UZ05ZQlBEUnJKSG1DbmlDN2JkQkoyelVLV1hOa3dDeHlhOEtlU2xKcHF3eHdZRTUydHM3a1hlV3BBYQ?oc=5"
     ]
    ]
   },
   {
-   "s": "Technology",
-   "h": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
-   "t": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+   "s": "Space",
+   "h": "SpaceX launches classified mission to orbit for the U.S. Space Force (photos)",
+   "t": "S. Space Force early this morning (Dec. 17), sending mystery payloads to orbit from California's central coast.",
    "l": [
     [
-     "arstechnica.com",
-     "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/"
+     "space.com",
+     "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-space-force-classified-ussf-491-mission"
+    ]
+   ]
+  },
+  {
+   "s": "Research",
+   "h": "The UN can’t agree on a new secretary-general. What happens now?",
+   "t": "UN Secretary-General António Guterres will finish his term at the end of 2026, and the nations of the world can’t settle on a successor.",
+   "l": [
+    [
+     "theconversation.com",
+     "https://theconversation.com/the-un-cant-agree-on-a-new-secretary-general-what-happens-now-299357"
     ]
    ]
   },
   {
    "s": "Physics",
-   "h": "A crystal-based nuclear clock exhibits sustained 30-hour operation",
-   "t": "In recent decades, many physicists have been working on more precise clocks for various applications, ranging from ordinary timekeeping to tests of fundamental physics.",
+   "h": "Improving the consistency of lipid nanoparticles for RNA-based medicines",
+   "t": "When you receive an RNA vaccine, the RNA is packaged in lipid nanoparticles (LNPs). The distribution of RNA among individual particles and its arrangement within them can influence how LNPs interact with cells and release their RNA.",
    "l": [
     [
      "phys.org",
-     "https://phys.org/news/2026-12-crystal-based-nuclear-clock-sustained.html"
+     "https://phys.org/news/2026-12-lipid-nanoparticles-rna-based-medicines.html"
     ]
    ]
   },
   {
-   "s": "Economics in Tech",
-   "h": "US stocks to watch today, December 16: Nvidia leads Wall Street’s most active stocks as Micron and Sandisk - The Economic Times",
-   "t": "",
+   "s": "Technology",
+   "h": "Google scraps plan to force schools to allow AI summaries to use search",
+   "t": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC).",
    "l": [
     [
-     "m.economictimes.com",
-     "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNN1FfT0FyeEE1V1RkYmk3SFhoLXZ5TW9OSnFaVUhjSmhaNlhPSXVQYzdHSnZlMC0tNEF6YlUzTzZqVFJBclE2a0pIdmJBWVQ2N3pXSGNzbVRKa0cyVzVxYTl3YmJrUGQyQlZZU25GUXdBb1NrclhUWXdBVGJNbTlqVXhMbEhya0t1SnJYcDY0aG5JMHJIUzdsS0p3SlB0TlZZZVVhTXFRR0VJYmNJXzBIdjJtXzNoQ2xBeG04TFc5UWI4dVBsMHRIelE5cnZoSTNERllSYVlvWTgtVE1Hal9ST1NlTTgxLV84azZLWmlJbUdJNk1kNU94cGdCX1BWM2JxTzJpY2gxVUxseXlDWDM3bHM1eDdBZ0xlUHZxOEM0MXl4MXpXYjFpUzJUUXQyVUwxM082WUs5T2ZSYy1rWUN1Y0I1enJ2eFJPNjhJd1F0M2dicGJv0gHaAkFVX3lxTFBPR3ViT2FOX0NHR0o1emJEendGOXFMWVcxZ28wQTg3QTFLR04wMXFJeEhkZGtwY0dPdEVVekpSSFBybWVPVjBDcWdUWVBZSEJZSkZNTG90ZW9ucjVseEc0cXNiZ282My1TYTNZeDR2UkthUEtHSm9EaWl3MEpwZGZMS3NWUmhoVTB0OEY4N1B1c3JrTmdNXzNHNU1mRjBxNWJtNUtkSllfMlY1OW93NWFuT2lfRFl0VmUwVDJEV3JodW10c1RJaE1oSHBkSlFvV2Z3TmpiQ2J6XzZ1UHMzTnBhZDB4Z2Zsel9LR2NyWVEycFJyUDM1MG5nLS00dkhpS0tDYVdoSjJMLVpZaVVUNFRZSUdiY2VkOWp6Rm81ZUk1VWZQbFdSOE50Y2dJRHFucjJBSXpUSDhaeDktRFI3TEdLNlh0Z24tLTliaHBtRHYwdnVjNlNGMkNhTWc?oc=5"
+     "theverge.com",
+     "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc"
+    ],
+    [
+     "arstechnica.com",
+     "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/"
     ]
    ]
   },
   {
    "s": "Science",
-   "h": "Scientists discover the brain’s secret weapon against cancer",
-   "t": "Scientists have discovered that the brain may possess a natural defense against aggressive brain tumors. While previous research has shown that certain types of brain activity can fuel cancer growth, researchers have now identified neural circuits that do just the opposite.",
+   "h": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+   "t": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans during a brutal ice age.",
    "l": [
     [
      "sciencedaily.com",
-     "https://www.sciencedaily.com/releases/2026/12/261211205622.htm"
+     "https://www.sciencedaily.com/releases/2026/12/261216061748.htm"
     ]
    ]
   }
