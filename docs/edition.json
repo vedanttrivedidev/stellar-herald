@@ -5,27 +5,38 @@
   "Physics",
   "Space"
  ],
- "breaking": [],
- "stories": [
+ "breaking": [
   {
-   "s": "Economics in Tech",
-   "h": "Nifty's 700-point trap: What will it take for bulls to break free? - The Economic Times",
+   "h": "Nvidia board says it spoke to Clayton and Bessent after Huang resigned - KVNU News Talk",
    "t": "",
    "l": [
     [
-     "m.economictimes.com",
-     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSW9tRGVncjhoakMteHpEVkExNFBlUXNxZENfUkY0Qk0zeDVGQUR0dVBvdlBURUpHRjdCenVLRHlpQ0xUSURzS2xVRWo0by1MSzZWa3F6YVIwbkJ3S0dqZUhZbmZwX1dKOG56SHl3OHVzdVEwQ2VBem9sUTlBMnd3N1NrVVgyRl81dGh0UUZpX01kWUVvNFpEdmZnOElETkdsYmRveDUtU2RKR2p4SUp4WkZKRTJXVFdGenU4RzU4bWFRTURyQ3o5MXN2Yk5oYUR4OTFV0gHYAUFVX3lxTE41WkhzQXk1Q0FNVkthZ3d1SDY2QjNLUFBsMmNhRGdRUDFNbWhiSndxVXJnVFdsZmNsQlVLRVk5MlE2ZGFPcE1EdzBJU0I0TDJPUjZDQnhzQ0VyNnVISk5seFhBVjBfTVhhTmx1SDJlR21rbEc5NGpHM0R0NXhaem1ScDZJOXk1ODlmSzhDRl9pb2MwYUo4SVJ1LUkwVkloNFFUV283T3RtRWhaWjBEZ28zc1k1XzFwN25KQjRocUZkVUFHTEFGTWtfRVZEQ0h3eHNVemhCejlZUA?oc=5"
+     "kvnutalk.com",
+     "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMFE2ek5HN25XcjdYdDlWNjJGZTBqZXhCMnYyY1E2UEp2RUkzSElGQTdzcElKV1dNVnJxRVpLSWhjUEIyVXh1cHhkT21Za2RMWVlqOS1yaWY0Wi1Oa1lPV094ZjJjQkc1X21IdHpHcnppTGpFMUNMM1M1cXdVQzFhSmwzYWZXamNZNWtfOTJHX1ltM1JHOTFB?oc=5"
+    ]
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "s": "Space",
+   "h": "Don't miss the Ursid meteor shower peak overnight on Dec. 21-22! Here's what to expect",
+   "t": "The Ursid meteor shower peaks overnight on Dec. 21-22 as Earth plunges through the debris stream from Comet 8P/Tuttle. Here's what you need to know.",
+   "l": [
+    [
+     "space.com",
+     "https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect"
     ]
    ]
   },
   {
-   "s": "Space",
-   "h": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
-   "t": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+   "s": "Economics in Tech",
+   "h": "Should You Buy Micron Technology Stock While It's Below $1,000? - WEEX",
+   "t": "",
    "l": [
     [
-     "science.nasa.gov",
-     "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/"
+     "weex.com",
+     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMGY1U0ZtWWdzS1JPN3ZnbnZtenE4Qm81NDZJeEtiWm03ZWxsWDlFUC03XzlDamkyN3oxcUJuSnVqNjB4YUxycTRQX0JWOWFSTDd5MzZoa05DYV9aN29FWFowbk9YcE1QaDVibmtWZ2hDOGNqSGdYWS1YZml0QS1sbmtHRUt5ZXNLYmx1R3dkcVNzNDdWLXBYX3RlY3o1TDk2RFNJNEpQMmRSOUcyX0tycVctZWlBbkRF?oc=5"
     ]
    ]
   },
@@ -48,17 +59,6 @@
     [
      "arstechnica.com",
      "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/"
-    ]
-   ]
-  },
-  {
-   "s": "Science",
-   "h": "Honeybee semen contains a secret weapon against a deadly parasite",
-   "t": "Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide.",
-   "l": [
-    [
-     "sciencedaily.com",
-     "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"
     ]
    ]
   }
