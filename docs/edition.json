@@ -1,35 +1,53 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "notify": [
   "Technology",
   "Physics",
   "Space"
  ],
- "breaking": [
+ "breaking": [],
+ "stories": [
   {
-   "h": "Nvidia board says it spoke to Clayton and Bessent after Huang resigned - ABC News - Breaking News, Latest News and Videos",
+   "s": "Economics in Tech",
+   "h": "Nifty's 700-point trap: What will it take for bulls to break free? - The Economic Times",
    "t": "",
    "l": [
     [
-     "abcnews.com",
-     "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZS1kRFhxWDVGZ0tpOE9qc2NvRVR5NTA4aU10YmU1UHpxTlJHVUIwWjVuZUI4cXJub29kakpjWHhJQjVfLTVJNUZsdV9PZnVBWlUydDI5SC1jWGlvT0FMcTlVc3RzbXh1Vkx0WXB1WGkxY0NKc1NNMUR3d0VVZ3FCalRIZC1SUU55MEdUc3FTUExiR21pYkdXNlZnTmZMdHl1OGxRQ2d30gGrAUFVX3lxTE1tTnFtWVBubG4tZGx4cUVZM0RGSFpFaFhBSVdmYzJhOWo4Q0FHTFoteTdwLS1kOWVEc3U3bnkwczEtbHRqdERraWxVZlBjSFhOSTR2MEVzdXZYTk8zbGtYeHBLX3FyclNleUtFQzYtRlVVUVpLVUNMWlhESDNyQW95LTNjZkhOLXBhY0RtU2VBOVpob3oxZVVtSmJtQmFWVlU3TVpxeXhnX1lVaw?oc=5"
-    ],
-    [
-     "abcnews.com",
-     "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaFZ3R3pGZnEtS1JtamxzbVVGTmdKRlQtRGZxWlJQXzVUN0dZZmlfY21lSGtfN1QwMXNrcGxZU1NmVVdOMWlNMHF6SDJyYnJsNi1SbmV4MGdIUTRhTUJGYW1RVHpYeDZDYWExd1JmRG04Zjl1bnhTbTFxSG5wU2dQUlBGNjQyRm5mN3BwZGdFVnYzdUw40gGaAUFVX3lxTFA3Unp3ZDlYaHV2eHJQV0ZhNkcwYjlkbHFCSmNLcmQ0WERVWFl3Q3g1ZHFhTFF4N3dTRG1jXzluVUVlUjhjQ0xCWmFFQ1N0ZXpVWWVhRDFXNFlUNUN3RlkycjdJVk43aDFlaGFRNlozV1ZJZjZJQm1sZU1MU0VmYUFad2k0aHpITDMyVHNGekc2Q191LVRuQ21uX2c?oc=5"
+     "m.economictimes.com",
+     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNSW9tRGVncjhoakMteHpEVkExNFBlUXNxZENfUkY0Qk0zeDVGQUR0dVBvdlBURUpHRjdCenVLRHlpQ0xUSURzS2xVRWo0by1MSzZWa3F6YVIwbkJ3S0dqZUhZbmZwX1dKOG56SHl3OHVzdVEwQ2VBem9sUTlBMnd3N1NrVVgyRl81dGh0UUZpX01kWUVvNFpEdmZnOElETkdsYmRveDUtU2RKR2p4SUp4WkZKRTJXVFdGenU4RzU4bWFRTURyQ3o5MXN2Yk5oYUR4OTFV0gHYAUFVX3lxTE41WkhzQXk1Q0FNVkthZ3d1SDY2QjNLUFBsMmNhRGdRUDFNbWhiSndxVXJnVFdsZmNsQlVLRVk5MlE2ZGFPcE1EdzBJU0I0TDJPUjZDQnhzQ0VyNnVISk5seFhBVjBfTVhhTmx1SDJlR21rbEc5NGpHM0R0NXhaem1ScDZJOXk1ODlmSzhDRl9pb2MwYUo4SVJ1LUkwVkloNFFUV283T3RtRWhaWjBEZ28zc1k1XzFwN25KQjRocUZkVUFHTEFGTWtfRVZEQ0h3eHNVemhCejlZUA?oc=5"
     ]
    ]
-  }
- ],
- "stories": [
+  },
   {
    "s": "Space",
-   "h": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
-   "t": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+   "h": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+   "t": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
    "l": [
     [
      "science.nasa.gov",
-     "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/"
+     "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/"
+    ]
+   ]
+  },
+  {
+   "s": "Physics",
+   "h": "Researchers develop new ways to understand binding in complex proteins",
+   "t": "Amyloids, long chains of misfolded proteins associated with diseases like Alzheimer's, clump together to form plaques. These plaques can bind sugars, metals and proteins naturally found in the body, creating amyloid coronas.",
+   "l": [
+    [
+     "phys.org",
+     "https://phys.org/news/2026-12-ways-complex-proteins.html"
+    ]
+   ]
+  },
+  {
+   "s": "Technology",
+   "h": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+   "t": "The vibes are great.",
+   "l": [
+    [
+     "arstechnica.com",
+     "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/"
     ]
    ]
   },
@@ -41,54 +59,6 @@
     [
      "sciencedaily.com",
      "https://www.sciencedaily.com/releases/2026/12/261217005639.htm"
-    ]
-   ]
-  },
-  {
-   "s": "Technology",
-   "h": "Linux app support fixes one of the Googlebooks’ biggest problems",
-   "t": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers.",
-   "l": [
-    [
-     "theverge.com",
-     "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab"
-    ]
-   ]
-  },
-  {
-   "s": "Physics",
-   "h": "What is fluctuation engineering? How light in the dark can reshape materials",
-   "t": "There's a rapidly advancing new way to manipulate quantum materials, one that does not rely on pressure, heat, lasers, magnets or other external driving forces.",
-   "l": [
-    [
-     "phys.org",
-     "https://phys.org/news/2026-12-fluctuation-dark-reshape-materials.html"
-    ]
-   ]
-  },
-  {
-   "s": "Economics in Tech",
-   "h": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards - MarketWatch",
-   "t": "",
-   "l": [
-    [
-     "marketwatch.com",
-     "https://news.google.com/rss/articles/CBMiywFBVV95cUxPY3ZWbXgya0VaV0hkOTRCYVNpMGxmZFdwdno4c1kxM2xxMG5HSHNtbF9QU0ZqTktCa1pwUlZ0MWw1NU1vN2g5alY5VGdONnhNUVBob3hkM1F5aWhZOEowLTNsWGt3QUctdjVtZWJMcFJkVWZXMlNRSG1CYjNRaHVvVEFvdk1hMEdiWlhYWTNwN1FQdGxxa3JpS3g2cmxReFhkTEhHeS1nbENvTDJESnF1M0lybVNsbF80QTFJVENmTTJIRGV2dGZZNTNNVQ?oc=5"
-    ],
-    [
-     "businessinsider.com",
-     "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT1NlU0pER2d3XzRpY0t4RTZTWnYzaUo2aEZaYzZlSUxPZkc4Tkl4NFM2V0ZMRDZoVDloa0YyNjFkdHVxZXE3V190QWRNNmxsZWNVcHUwWFhMZlluNHpIQlFhYVBDTGRkMmIwYkxyQnRLN0pYYWpSenNyRkJGNGJYeDdwbVphNWdQcy1lR3lTZ1ZiS3NQS2JUSFQ2SWd2bEt2SE1r?oc=5"
-    ]
-   ]
-  },
-  {
-   "s": "Research",
-   "h": "Kaliningrad: Russia’s plan for military buildup needs to be taken with a pinch of salt",
-   "t": "Sandwiched between Poland and Lithuania, Kaliningrad has undergone a series of economic and political changes over time.",
-   "l": [
-    [
-     "theconversation.com",
-     "https://theconversation.com/kaliningrad-russias-plan-for-military-buildup-needs-to-be-taken-with-a-pinch-of-salt-299133"
     ]
    ]
   }
