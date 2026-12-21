@@ -1,64 +1,53 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "notify": [
   "Technology",
   "Physics",
   "Space"
  ],
- "breaking": [
+ "breaking": [],
+ "stories": [
   {
-   "h": "Nvidia board says it spoke to Clayton and Bessent after Huang resigned - KVNU News Talk",
+   "s": "Economics in Tech",
+   "h": "Asias investment boom to expand beyond AI, industrial modernisation to drive growth: Morgan Stanley - The Tribune",
    "t": "",
    "l": [
     [
-     "kvnutalk.com",
-     "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMFE2ek5HN25XcjdYdDlWNjJGZTBqZXhCMnYyY1E2UEp2RUkzSElGQTdzcElKV1dNVnJxRVpLSWhjUEIyVXh1cHhkT21Za2RMWVlqOS1yaWY0Wi1Oa1lPV094ZjJjQkc1X21IdHpHcnppTGpFMUNMM1M1cXdVQzFhSmwzYWZXamNZNWtfOTJHX1ltM1JHOTFB?oc=5"
-    ]
-   ]
-  }
- ],
- "stories": [
-  {
-   "s": "Space",
-   "h": "Don't miss the Ursid meteor shower peak overnight on Dec. 21-22! Here's what to expect",
-   "t": "The Ursid meteor shower peaks overnight on Dec. 21-22 as Earth plunges through the debris stream from Comet 8P/Tuttle. Here's what you need to know.",
-   "l": [
-    [
-     "space.com",
-     "https://www.space.com/stargazing/meteor-showers/dont-miss-the-ursid-meteor-shower-peak-overnight-on-dec-21-22-heres-what-to-expect"
+     "tribuneindia.com",
+     "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPbGFGbTRuLVlqSlhlSmNzcE9abDAwazlQYlFpdXIxbVNzTjhkaHRldkU1WlhrQm9KYkYzazk3aDV0WXp0R28yWVJiTHp0VlhocC1kTVdiYkdlR2oxTVk4ZDBNLTRWTVkxNGY4OW15ME83ajREQmZFbzhFaDVLa05qT29vNnMyU3VZOS1lNXBJWHlIQW9Hb0pjcDluS05EZ2pHb3ZGQkRhT1RfeXJIRmJVSzRnQTUxU2VkYU5STE96SzRGbHo5T19rZUxnT3JuN25WZ0hvbllQVHFFbWkzVU85OWNIeUkzRThsNnFDZnRaZ2tQdzRncFU0WtIB-AFBVV95cUxPbGFGbTRuLVlqSlhlSmNzcE9abDAwazlQYlFpdXIxbVNzTjhkaHRldkU1WlhrQm9KYkYzazk3aDV0WXp0R28yWVJiTHp0VlhocC1kTVdiYkdlR2oxTVk4ZDBNLTRWTVkxNGY4OW15ME83ajREQmZFbzhFaDVLa05qT29vNnMyU3VZOS1lNXBJWHlIQW9Hb0pjcDluS05EZ2pHb3ZGQkRhT1RfeXJIRmJVSzRnQTUxU2VkYU5STE96SzRGbHo5T19rZUxnT3JuN25WZ0hvbllQVHFFbWkzVU85OWNIeUkzRThsNnFDZnRaZ2tQdzRncFU0Wg?oc=5"
     ]
    ]
   },
   {
-   "s": "Economics in Tech",
-   "h": "Should You Buy Micron Technology Stock While It's Below $1,000? - WEEX",
-   "t": "",
+   "s": "Space",
+   "h": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+   "t": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
    "l": [
     [
-     "weex.com",
-     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMGY1U0ZtWWdzS1JPN3ZnbnZtenE4Qm81NDZJeEtiWm03ZWxsWDlFUC03XzlDamkyN3oxcUJuSnVqNjB4YUxycTRQX0JWOWFSTDd5MzZoa05DYV9aN29FWFowbk9YcE1QaDVibmtWZ2hDOGNqSGdYWS1YZml0QS1sbmtHRUt5ZXNLYmx1R3dkcVNzNDdWLXBYX3RlY3o1TDk2RFNJNEpQMmRSOUcyX0tycVctZWlBbkRF?oc=5"
+     "science.nasa.gov",
+     "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/"
     ]
    ]
   },
   {
    "s": "Physics",
-   "h": "Researchers develop new ways to understand binding in complex proteins",
-   "t": "Amyloids, long chains of misfolded proteins associated with diseases like Alzheimer's, clump together to form plaques. These plaques can bind sugars, metals and proteins naturally found in the body, creating amyloid coronas.",
+   "h": "A Dutch train platform reveals the physics of waiting",
+   "t": "At Eindhoven Central Station in the Netherlands, between two buildings, one of which houses a café and a waiting room, there is a bench on platform 2, between tracks 3 and 4.",
    "l": [
     [
      "phys.org",
-     "https://phys.org/news/2026-12-ways-complex-proteins.html"
+     "https://phys.org/news/2026-12-dutch-platform-reveals-physics.html"
     ]
    ]
   },
   {
    "s": "Technology",
-   "h": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
-   "t": "The vibes are great.",
+   "h": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+   "t": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing sel",
    "l": [
     [
-     "arstechnica.com",
-     "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/"
+     "theverge.com",
+     "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
     ]
    ]
   }
