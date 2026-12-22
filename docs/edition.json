@@ -1,5 +1,5 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "notify": [
   "Technology",
   "Physics",
@@ -9,45 +9,71 @@
  "stories": [
   {
    "s": "Economics in Tech",
-   "h": "Asias investment boom to expand beyond AI, industrial modernisation to drive growth: Morgan Stanley - The Tribune",
+   "h": "China stocks fall as US chip curbs revive AI trade concerns - The Economic Times",
    "t": "",
    "l": [
     [
-     "tribuneindia.com",
-     "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPbGFGbTRuLVlqSlhlSmNzcE9abDAwazlQYlFpdXIxbVNzTjhkaHRldkU1WlhrQm9KYkYzazk3aDV0WXp0R28yWVJiTHp0VlhocC1kTVdiYkdlR2oxTVk4ZDBNLTRWTVkxNGY4OW15ME83ajREQmZFbzhFaDVLa05qT29vNnMyU3VZOS1lNXBJWHlIQW9Hb0pjcDluS05EZ2pHb3ZGQkRhT1RfeXJIRmJVSzRnQTUxU2VkYU5STE96SzRGbHo5T19rZUxnT3JuN25WZ0hvbllQVHFFbWkzVU85OWNIeUkzRThsNnFDZnRaZ2tQdzRncFU0WtIB-AFBVV95cUxPbGFGbTRuLVlqSlhlSmNzcE9abDAwazlQYlFpdXIxbVNzTjhkaHRldkU1WlhrQm9KYkYzazk3aDV0WXp0R28yWVJiTHp0VlhocC1kTVdiYkdlR2oxTVk4ZDBNLTRWTVkxNGY4OW15ME83ajREQmZFbzhFaDVLa05qT29vNnMyU3VZOS1lNXBJWHlIQW9Hb0pjcDluS05EZ2pHb3ZGQkRhT1RfeXJIRmJVSzRnQTUxU2VkYU5STE96SzRGbHo5T19rZUxnT3JuN25WZ0hvbllQVHFFbWkzVU85OWNIeUkzRThsNnFDZnRaZ2tQdzRncFU0Wg?oc=5"
+     "m.economictimes.com",
+     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUDFGdXBrUVFxT0lteVBhbGpqQnlmdlhBQ2ExcjZHNU9nWmlPV2tiWE9XU3ZXZVEyQVZqQ1d1bWlYQUVzODRzSnpyOFh3T0RyR2I2dGp6bFU1dlJQZElES1EzX295NV9WcGNSM0hVaWZMM24wZ0pocFd2UE9Ldk5NbjJaY2RlODRWa01tR2VXLURrSGE2N0c5blNGX2JwbVEteDJvWVk3ZG1DZTN1QkQwZC1KT2RvMmk0TGJ1clNERldhSmtWSmFUWkhxbFppZVR3a0HSAdcBQVVfeXFMTl9iWFlmWk9Ba1phSHdWQmhmdndUcnE3aWVrZktJM2JuOHpqSGlXekhaWWtiV1JySG1BWXFnREs4UGxGdl85SGJ2M2g3WGliT3JoTjAzMUpHOWRGb08zYzhjdlBObFU4UHdKcHFoajdxTC1YcFNSR0FBakNENDNLNTUtS3lYTWxTLWxlRk0ybkFRRnJLVUtuMVF0MnhheWVQVnhDbjZCWDVuemZOU0pkeGwxSV8yd3daOWJHdlpHWEdsOXd1MHZ5TG1jZTJxWHNlMkVlc085WVU?oc=5"
+    ],
+    [
+     "japantimes.co.jp",
+     "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYndvX0tEaTYtUUV0cHViemQ3QXlrUm9WUnRCbVJNdWMxY3k5dHFJdmMxXy1kSkt2alpLbHJlUDZzQ2YtSFVWdGRBQlE1aFFrZWIta3lfOWVvY3UwdXRwSTJFbTUyZjFfNmFNcTBvY1RqNFpLYWxEOFVRZlVfdFRMTHBnd3BzZkxKblZZNQ?oc=5"
     ]
    ]
   },
   {
    "s": "Space",
-   "h": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
-   "t": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+   "h": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
+   "t": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
    "l": [
     [
      "science.nasa.gov",
-     "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/"
-    ]
-   ]
-  },
-  {
-   "s": "Physics",
-   "h": "A Dutch train platform reveals the physics of waiting",
-   "t": "At Eindhoven Central Station in the Netherlands, between two buildings, one of which houses a café and a waiting room, there is a bench on platform 2, between tracks 3 and 4.",
-   "l": [
-    [
-     "phys.org",
-     "https://phys.org/news/2026-12-dutch-platform-reveals-physics.html"
+     "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/"
     ]
    ]
   },
   {
    "s": "Technology",
-   "h": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
-   "t": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing sel",
+   "h": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+   "t": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
    "l": [
     [
-     "theverge.com",
-     "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+     "arstechnica.com",
+     "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/"
+    ]
+   ]
+  },
+  {
+   "s": "Physics",
+   "h": "Mixing two elements activates the idle surface of an atomically thin catalyst",
+   "t": "Hydrogen is often described as a clean fuel of the future, but making it efficiently depends on catalysts that speed up the step where hydrogen ions combine into hydrogen gas. The best catalyst, platinum, is rare and expensive.",
+   "l": [
+    [
+     "phys.org",
+     "https://phys.org/news/2026-12-elements-idle-surface-atomically-thin.html"
+    ]
+   ]
+  },
+  {
+   "s": "Research",
+   "h": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+   "t": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are.",
+   "l": [
+    [
+     "quantamagazine.org",
+     "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/"
+    ]
+   ]
+  },
+  {
+   "s": "Science",
+   "h": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
+   "t": "Scientists have discovered a remarkable worm that systematically deletes around 61% of its DNA during early development, while preserving its full genome in just two cells.",
+   "l": [
+    [
+     "sciencedaily.com",
+     "https://www.sciencedaily.com/releases/2026/12/261218015837.htm"
     ]
    ]
   }
