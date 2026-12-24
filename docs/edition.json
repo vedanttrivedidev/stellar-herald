@@ -1,5 +1,5 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "notify": [
   "Technology",
   "Physics",
@@ -9,71 +9,71 @@
  "stories": [
   {
    "s": "Economics in Tech",
-   "h": "POSCO expands technology and financial support for SMEs (small and medium-sized enterprises) to strengthen the steel supply chain - 머니투데이",
+   "h": "SK Hynix Commits $10 Billion to AI and Semiconductor Investments, Signalling Broader Ambitions Beyond Memory Chips. - CXO Digitalpulse",
    "t": "",
    "l": [
     [
-     "mt.co.kr",
-     "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zaG9QUFJMUXVyUFctNzlwZmV2VGg1SElqY2U1cXhKS3NXT0tCYnBuVjdJZ3dmbnc3M0ZweHZGekZVSV9MRXppenZyZkNRSHp5cktHOGhySjEwbU1qaG5NcG45VVBiTDJYY0NrdFJxQzM?oc=5"
+     "cxodigitalpulse.com",
+     "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUk51dThZS0RzRV9VdDNfRElnNEVKNWJMOE5QVHlzZFotR0RhMEo3TVBNMTJWSXZmR1VfSzFCR1R2cC1vZ1Mwa0hKWGdzaEZlQkt3cC15M0VNNk91NVZHTVp3aE54NG90dnZZU1M0bHhua3c1UDVOS05pNEVNQnltTTZWeFhGTUYwM1BkRjRtdVpOZXFzZzB6RUFDbi1qamM0SXFDeVZTSnc1RlNzRVdETTM3WEh6UFRsOVhXelY2aVo0YjJzbEFCM3dMVWZ6MXFwWTUzV2pZa19TZFNONEE?oc=5"
     ]
    ]
   },
   {
    "s": "Space",
-   "h": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
-   "t": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+   "h": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+   "t": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
    "l": [
     [
      "science.nasa.gov",
-     "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/"
-    ]
-   ]
-  },
-  {
-   "s": "Research",
-   "h": "Clint Eastwood: the Hollywood legend who was never afraid to take risks",
-   "t": "Eastwood, who died at 96, could have been content with simply being a movie star. Instead, he made a lifelong contribution to cinema.",
-   "l": [
-    [
-     "theconversation.com",
-     "https://theconversation.com/clint-eastwood-the-hollywood-legend-who-was-never-afraid-to-take-risks-227448"
-    ]
-   ]
-  },
-  {
-   "s": "Physics",
-   "h": "Sodium superoxide: A new window into quantum magnetism",
-   "t": "Quantum materials are garnering interest because their electronic and magnetic properties can give rise to behaviors that differ fundamentally from those of conventional materials. Among them, low-dimensional quantum spin systems are particularly intriguing.",
-   "l": [
-    [
-     "phys.org",
-     "https://phys.org/news/2026-12-sodium-superoxide-window-quantum-magnetism.html"
+     "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/"
     ]
    ]
   },
   {
    "s": "Technology",
-   "h": "Live-action Legend of Zelda gets first trailer",
-   "t": "\"The world as we know it is changing. A great evil rises from the deep.",
+   "h": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+   "t": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that",
    "l": [
     [
-     "arstechnica.com",
-     "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/"
+     "theverge.com",
+     "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown"
     ],
     [
-     "theverge.com",
-     "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer"
+     "arstechnica.com",
+     "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/"
+    ]
+   ]
+  },
+  {
+   "s": "Physics",
+   "h": "Physicists use light to 'see' an atom, without actually illuminating it",
+   "t": "Imagine that shining a flashlight into a pitch-black room allowed you to \"see\" an object that was still in the dark, entirely outside of the light's beam. That's essentially what MIT physicists have managed to do at the quantum scale.",
+   "l": [
+    [
+     "phys.org",
+     "https://phys.org/news/2026-12-physicists-atom-illuminating.html"
     ]
    ]
   },
   {
    "s": "Science",
-   "h": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
-   "t": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice. The findings suggest that plasmalogens could potentially help reverse age-related cognitive decline and promote brain regeneration.",
+   "h": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
+   "t": "Swedish scientists have transformed lightweight wood into a remarkably strong, transparent, and flexible material with a strength-to-weight ratio comparable to aluminum.",
    "l": [
     [
      "sciencedaily.com",
-     "https://www.sciencedaily.com/releases/2026/12/261221061308.htm"
+     "https://www.sciencedaily.com/releases/2026/12/261219011211.htm"
+    ]
+   ]
+  },
+  {
+   "s": "Research",
+   "h": "Why we can’t get enough of dystopian stories",
+   "t": "Today on The Conversation Weekly, we ask why we’re so drawn to fictional dystopias when the real world already feels increasingly bleak.",
+   "l": [
+    [
+     "theconversation.com",
+     "https://theconversation.com/why-we-cant-get-enough-of-dystopian-stories-299351"
     ]
    ]
   }
