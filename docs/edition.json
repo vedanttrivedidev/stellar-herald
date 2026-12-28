@@ -1,75 +1,53 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-28",
  "notify": [
   "Technology",
   "Physics",
   "Space"
  ],
- "breaking": [
-  {
-   "h": "Jensen Huang Resignation: Kress Interim, China Unproven - shattered.io",
-   "t": "",
-   "l": [
-    [
-     "shattered.io",
-     "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT0g0UTQ3WUlLdE9LVDFFdFgxTzB0T1Z3NE00VHNxRi14dlpxUFpqRUlvcS1MeXVPUDc5MnRlYld6c0lrbjQ5X3kySlhzN3JDMFJFM1lWcDlxZGhjNXBMTVdJLWVSampkTjZYNzA0Ymp6YkF0VjlDaXJYd0ZYc3VadE1LSlJYOWpyLWZuamI3M28zRmZ0OXlxYU5WbWVoYTRjRFIyZjZRQQ?oc=5"
-    ]
-   ]
-  }
- ],
+ "breaking": [],
  "stories": [
   {
    "s": "Economics in Tech",
-   "h": "Hyundai Motor's robot expectations reignite… Will CES provide a concrete blueprint for commercialization? - 머니투데이",
+   "h": "Investors brace for a wild 2027 as US curbs and tumbling stocks deflate Asia's AI bubble - ABC News - Breaking News, Latest News and Videos",
    "t": "",
    "l": [
     [
-     "mt.co.kr",
-     "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHYk04Z3dFbmNTSXpta1VtT3hUUGJzM19iaEU1eG5XTGNvSlVNLVpUUW0zLUdVRFpWd0xnbXdmeXl1Zk9HXzlhSFNrdVpTbUdoRkYzMG1HYXE0UjdWT3E0a0J2MmZUSkhDQzZPZGRjZTU?oc=5"
+     "abcnews.com",
+     "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa2ZsQ1ItNWw3MHVLZnVhMjVrcXZxajEyN3dxQnlnNWpfZ2RIMkJYdVI2WFUyNXRjQzBFT2puUEVFZVVISVhqOThBVF9NelBsWEFndWlpanRFZXNYU2ttLVpWV2ozNDBDazJLclNnczRfejRHWG43bXJGZXVPUDl3XzRBVFJFWTNxc2l1Tlp2eWFQYkQzMm9DMjZrYmRfXzVHOXBn0gGoAUFVX3lxTE0wa0J2bEVFRlZ2TmlIUExYS1dVdV9iY1EzaURYNklpMGZQbXUtVlc0Rm1EcFJSN0lUcV9SSFl0Y3hTTE5uMWd0TlNRRFhQMlBZdmtFSXVSeTc0VDAzV1RtMXhtZG95eXNmUkJwUnpJV3hsM01TS0ZZeTdLNmc1OWlpUW51bjd1eEtNUVpqU1M2VFprSkR3LXhyMFUxTllwVW1vMzBJb0R1Mg?oc=5"
     ]
    ]
   },
   {
    "s": "Space",
-   "h": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
-   "t": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+   "h": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+   "t": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
    "l": [
     [
      "science.nasa.gov",
-     "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/"
+     "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/"
     ]
    ]
   },
   {
    "s": "Science",
-   "h": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
-   "t": "After more than 165 years, one of mathematics’ most famous unsolved problems may finally have met its match. Mathematician Levent Alpöge has used AI to produce a claimed proof of the generalized Riemann hypothesis, publishing it as more than 17 million lines of code.",
+   "h": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+   "t": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. S. adults by 2020, despite its potential cardiovascular benefits.",
    "l": [
     [
      "sciencedaily.com",
-     "https://www.sciencedaily.com/releases/2026/12/261220235615.htm"
-    ]
-   ]
-  },
-  {
-   "s": "Physics",
-   "h": "Computer simulations challenge the idea that the womb is completely dark",
-   "t": "The human womb may not be the completely dark environment we once assumed it to be. Given the layers of skin, fat and muscle that light must pass through to reach the womb, it was thought that very little, if any, would make it that far.",
-   "l": [
-    [
-     "phys.org",
-     "https://phys.org/news/2026-12-simulations-idea-womb-dark.html"
+     "https://www.sciencedaily.com/releases/2026/12/261221080327.htm"
     ]
    ]
   },
   {
    "s": "Technology",
-   "h": "One company says Congress just gave it a green light for deep-sea mining",
-   "t": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor.",
+   "h": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+   "t": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music.",
    "l": [
     [
      "theverge.com",
-     "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit"
+     "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on"
     ]
    ]
   }
