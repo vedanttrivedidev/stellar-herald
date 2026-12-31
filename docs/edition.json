@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "notify": [
   "Technology",
   "Physics",
@@ -9,56 +9,75 @@
  "stories": [
   {
    "s": "Economics in Tech",
-   "h": "Semiconductor boom sees 967.2 trillion won in trading volume… KOSPI faces 'trading drought' at year-end - 머니투데이",
+   "h": "Missing the S&P 500’s Best Five Days Turns Gains into Losses: Volatility Intensifies in 2027 - Moomoo",
    "t": "",
    "l": [
     [
-     "mt.co.kr",
-     "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SSVhRM2Q0UWs4NndjX2paOXVmNVBLRHBvWXl3WE5lVDIzVjFkd3lyTGdOQ192NWVZbTFDV05MRUtJX3E2V2lJVHhjaWxkV3dfb0tRN0xpMU9FQU1aVTFHMm5UMl9hREhfN1FvYg?oc=5"
+     "moomoo.com",
+     "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMGljOWFyMUE3QWlzbUZTN2t3eElqR2MzTTBDRlFDMW5QUXRKZEpMcVZGZTloQkxZbkl3UHcxVU52dXpobFBkd0lBRExIbjduWk9UVXY3cUJ3SHZSajE1el9ucG81ZG9MNEQ2SzJ4Z3hnNl9yVEV6WkhZNk9qQ1hnVVJITDBKRVBBWEVaTU4wZw?oc=5"
+    ],
+    [
+     "nasdaq.com",
+     "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTHpUSW9aVFJyRXpNMXpWS2JXU1ZGckFXMWpJZzVLU25wVW5BUlpRSDFHMi1ZWWxOaERHYWptU0tHNTgzb29uX1IxRUVkQ1RISU5nVC13OXR3bmstTHVibnR5MVJUNFhSYlVkLVZUa2xsaUlIelRtNDBxaTk0My15Rng5YnJySFRnUGUwSA?oc=5"
+    ],
+    [
+     "finance.yahoo.com",
+     "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaUx0ajVBenppaWQ4RlVLTUVRZV9mcHE2T19Hc3JnZXVPTkNJZzdWcWpHbVgtM2ZzSjVDVGFFRmJFSDY4UmRldjJIVDFsZ0xiWkN3cVo2RldzNDVucTY3V1YtM0NrbHRjNWVaMENycFRTbFFKVWdYMlVRUllNV25CZF9vVXpHYWctUXRZS1lnN1AxRWlZRmJwRkdvWWpZZ2I0N3c?oc=5"
     ]
    ]
   },
   {
    "s": "Space",
-   "h": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
-   "t": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+   "h": "APOD: 2026 December 31 – A Year of Launches",
+   "t": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
    "l": [
     [
      "science.nasa.gov",
-     "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/"
+     "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/"
     ]
    ]
   },
   {
    "s": "Technology",
-   "h": "Trump’s strikes on Cuba put key energy shipping routes at risk",
-   "t": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question.",
+   "h": "The EPA won’t pull the plug on its online archive just yet",
+   "t": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now.",
    "l": [
     [
      "theverge.com",
-     "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs"
-    ]
-   ]
-  },
-  {
-   "s": "Science",
-   "h": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
-   "t": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months. These remarkably persistent corpses often form eerie “graveyards” that could make fungal outbreaks appear more widespread than they really are.",
-   "l": [
-    [
-     "sciencedaily.com",
-     "https://www.sciencedaily.com/releases/2026/12/261229020627.htm"
+     "https://www.theverge.com/policy/1063798/epa-web-archive-delay"
     ]
    ]
   },
   {
    "s": "Physics",
-   "h": "The “impossible” LED breakthrough that could change everything",
-   "t": "Scientists have overcome a fundamental barrier in electronics by using tiny molecular antennas to make electrically insulating nanoparticles emit exceptionally pure light.",
+   "h": "Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force",
+   "t": "Dark matter has mostly been an explanation for the universe's excess gravity, which cannot be explained by the observed ordinary matter. So far, no experiments have actually found dark matter particles.",
+   "l": [
+    [
+     "phys.org",
+     "https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html"
+    ]
+   ]
+  },
+  {
+   "s": "Science",
+   "h": "Life on Mars could be hiding just millimeters beneath the surface",
+   "t": "",
    "l": [
     [
      "sciencedaily.com",
-     "https://www.sciencedaily.com/releases/2026/12/261222034215.htm"
+     "https://www.sciencedaily.com/releases/2026/12/261230080907.htm"
+    ]
+   ]
+  },
+  {
+   "s": "Research",
+   "h": "Lifting weights may be more effective than aerobic exercise for easing depression",
+   "t": "Strength training could be particularly beneficial for people with depression, and even short sessions with light weights may help.",
+   "l": [
+    [
+     "theconversation.com",
+     "https://theconversation.com/lifting-weights-may-be-more-effective-than-aerobic-exercise-for-easing-depression-297553"
     ]
    ]
   }
