@@ -5,27 +5,38 @@
   "Physics",
   "Space"
  ],
- "breaking": [],
- "stories": [
+ "breaking": [
   {
-   "s": "Economics in Tech",
-   "h": "Malaysia’s data centre boom: Who benefits, and who pays the price? - The Vibes",
+   "h": "Nvidia’s 2027: 4 Rubin Dies Leaked, 0 RTX 60 Dates - shattered.io",
    "t": "",
    "l": [
     [
-     "thevibes.com",
-     "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZU04dVFzWWZvVHpZQ1U4MUFUQjRkX1FkZlZXODZKRUdzaTZtd01NeE01YWlOOFBjaHdvYTNLN0Y4LS0yN0JXSGgwazJUaTBGbjJ6bGxSZEdncDcxTFo3azJTZDd6SExmTXFhcVpGX0dhZU4xT0d2SWphNmNrOUZwaW0ySUN4WUNNRFJnV1JDejZZQlFramkwQXBDNDNnVHZscWZoQkhnblFxNHFZTDlMZw?oc=5"
+     "shattered.io",
+     "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMWtvbEc3X3NyTUttWGtIV1FodTc0SmlyYndjNURvTDZXSGRlT0tBaURjT2Ztc3hmcHpBdHY5MnFxcEhwa2RDNXNTaGZZVGh3bjh2WTRYdHJRY3RCMjJQcHlXQmNkY2lEWjd3SkRxYmNqeWZSd2Z5QVg4WkVZNGpOWVVGOVZ1Ym1YZjhXV2hsbm8?oc=5"
+    ]
+   ]
+  }
+ ],
+ "stories": [
+  {
+   "s": "Economics in Tech",
+   "h": "AI and Semiconductor Growth: India’s 2026 Milestones - https://www.newsage.in/",
+   "t": "",
+   "l": [
+    [
+     "newsage.in",
+     "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jX2xaMGw4WE53TGtIX2ZEWlM4clVoTjg5ZWUyUm40X2EwMEdTRjBTWC1fRGFWU3Z6UVZ0QzJvZHJzVG0ybEFnWExNcFB0RC1OZTQ3T3Bwd1BicjZTUkNWcTFXQ28zb2c5bi1ZeVZfdjVsUjluVnFGeA?oc=5"
     ]
    ]
   },
   {
    "s": "Space",
-   "h": "APOD: 2027 January 2 – Galaxies in Space",
-   "t": "APOD Science APOD APOD: 2027 January 2 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+   "h": "The first major meteor shower of 2027 could produce 120 meteors per hour — but there's a catch",
+   "t": "Despite favorable moonlight conditions, the timing of this year's Quadrantid meteor shower peak could leave US skywatchers at a disadvantage. But don't give up hope just yet.",
    "l": [
     [
-     "science.nasa.gov",
-     "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/"
+     "space.com",
+     "https://www.space.com/stargazing/meteor-showers/the-first-major-meteor-shower-of-2027-could-produce-120-meteors-per-hour-but-theres-a-catch"
     ]
    ]
   },
@@ -41,17 +52,6 @@
    ]
   },
   {
-   "s": "Science",
-   "h": "Why the world’s best coffee could taste worse in the future",
-   "t": "Climate change could make coffee less flavorful, with rising nighttime temperatures and drought stress threatening the quality and market value of specialty beans.",
-   "l": [
-    [
-     "sciencedaily.com",
-     "https://www.sciencedaily.com/releases/2026/12/261215075917.htm"
-    ]
-   ]
-  },
-  {
    "s": "Physics",
    "h": "CERN may have just uncovered the hidden structure of empty space",
    "t": "Scientists at CERN’s Large Hadron Collider may have uncovered the first evidence of a mysterious phenomenon predicted by physicists nearly 50 years ago.",
@@ -59,6 +59,17 @@
     [
      "sciencedaily.com",
      "https://www.sciencedaily.com/releases/2026/12/261215010435.htm"
+    ]
+   ]
+  },
+  {
+   "s": "Science",
+   "h": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+   "t": "Scientists have identified two types of brain cells with altered gene activity in people with depression, revealing disruptions in systems that regulate mood, stress, and inflammation. The breakthrough could open the door to an entirely new approach to treating the disorder.",
+   "l": [
+    [
+     "sciencedaily.com",
+     "https://www.sciencedaily.com/releases/2026/12/261222040400.htm"
     ]
    ]
   }
