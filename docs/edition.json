@@ -1,5 +1,5 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "notify": [
   "Technology",
   "Physics",
@@ -9,60 +9,56 @@
  "stories": [
   {
    "s": "Economics in Tech",
-   "h": "Can Nvidia regain investor confidence and reclaim its record valuation in 2027? - The Economic Times",
+   "h": "Malaysia’s data centre boom: Who benefits, and who pays the price? - The Vibes",
    "t": "",
    "l": [
     [
-     "m.economictimes.com",
-     "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNZVNqM0llRXJzWXV6V3ZGdURuNHhaRm9tM214OHJFOWU3UlQzaUh4eUdVWGZRcmFwZEtiMk10QVJkc2dzUU9pd0tSZTdXUDFocE1oLW01QXdUQjhTcjJQRlhCaDc4em40Unk5OGFxMUh2SjFPMk5zY3N4empEZU9IY0pBSGpUR3JDZ3dqMlRKZXdZbTZWSUhmb0NfNFRXcnMyNkVLa0ZHVVlTQzNDWk5CZWJ1UFd3cEdQQUtCc2VaRkhTRTlMZEVzU0tXYXN6MHd5M0lfZmZSZUVWdHBOc3BaVWdDdWtVRDdIdGFUN2x2TkoyMVNYZDloaXZ3?oc=5"
-    ],
-    [
-     "m.economictimes.com",
-     "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNVjFTUzNzeWVBNXhTQmNPamx4cFRZeTYwbDc1QmpzamlpaTBYOTZTeS14NV9lSk1DZmRtUVA5VHJaUVlzZ0NWNUl4WmRhMWJsSV9GZHpBMlZ0ejExUmkzM2FXcFhrVkN2RnBBRElyRngyYU9aM1oxRzU3SFpSVVl2bWhxMFRRVGlGSDNnSXRreUxBb3d1ckFZemVOdkdfUXpEYzRsckJCeGJYaVBhTkFuSEk3QVhRRzZyT3JrN3hpRjNQWDY3UmFYXzc4RDQ5enMyM3JKQndNdDI1R0dMTHRkR01FMkUtajhTQzZjYVpZckhiWkw5S0JtUVBVSE9XZDJhM0NaVlduUmhaeWNueklQX3B2ay1YcnpfM2s3TEFOaU8yREt0RW5uMFl30gGvAkFVX3lxTFBmTU9ibUk0RnhWcFNIWTZiUC1fWXhWbENwSzI3Mm05dzZkLU5ocnhNSklBMzBFTHc2cl82OEE2TkpkVkh2TzVIY2NOVm4tQnYzWjhOT2YyMERyM2VfVV9jR3ZtWXFpM2Q4SGswWkVTN0k3bUNwMFd2WmNkMGtaNTVRcHRld1VRSl9jZVR5a1VHZGl1eXBUSHhyQllXSW16T3JxZ3NTNk12bmtQeVBJOTJ5Rk9hZHpJM1FmYTg5ZFlnQm9IUkh1WnJMU1o2b0VxbFAyYTNJTFdJeFV6TG9rUm1OMlF1NkljMjlIcjE5bkxpdGVtQm5KWG56YWM1VThFWkJLQk9oVXdVSlNaRjROOTdNeHpnOHQ4R3FjVkt0aDlMaEhDNjAyVjJma0ZNdmx2VQ?oc=5"
+     "thevibes.com",
+     "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZU04dVFzWWZvVHpZQ1U4MUFUQjRkX1FkZlZXODZKRUdzaTZtd01NeE01YWlOOFBjaHdvYTNLN0Y4LS0yN0JXSGgwazJUaTBGbjJ6bGxSZEdncDcxTFo3azJTZDd6SExmTXFhcVpGX0dhZU4xT0d2SWphNmNrOUZwaW0ySUN4WUNNRFJnV1JDejZZQlFramkwQXBDNDNnVHZscWZoQkhnblFxNHFZTDlMZw?oc=5"
     ]
    ]
   },
   {
    "s": "Space",
-   "h": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
-   "t": "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
+   "h": "APOD: 2027 January 2 – Galaxies in Space",
+   "t": "APOD Science APOD APOD: 2027 January 2 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!",
    "l": [
     [
      "science.nasa.gov",
-     "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/"
+     "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/"
     ]
    ]
   },
   {
    "s": "Technology",
-   "h": "What made California storms bad enough to postpone the Rose Parade",
-   "t": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day.",
+   "h": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "t": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data.",
    "l": [
     [
      "theverge.com",
-     "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year"
+     "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
     ]
    ]
   },
   {
    "s": "Science",
-   "h": "NASA’s Webb reveals what happened inside a star just hours before it exploded",
-   "t": "NASA’s James Webb Space Telescope has uncovered evidence that a massive star underwent a dramatic internal transformation possibly just hours before exploding.",
+   "h": "Why the world’s best coffee could taste worse in the future",
+   "t": "Climate change could make coffee less flavorful, with rising nighttime temperatures and drought stress threatening the quality and market value of specialty beans.",
    "l": [
     [
      "sciencedaily.com",
-     "https://www.sciencedaily.com/releases/2026/12/261215010430.htm"
+     "https://www.sciencedaily.com/releases/2026/12/261215075917.htm"
     ]
    ]
   },
   {
    "s": "Physics",
-   "h": "Experiment finds first evidence of solar neutrino absorption on argon",
-   "t": "Neutrinos are elementary particles with no electric charge that interact very weakly with other matter.",
+   "h": "CERN may have just uncovered the hidden structure of empty space",
+   "t": "Scientists at CERN’s Large Hadron Collider may have uncovered the first evidence of a mysterious phenomenon predicted by physicists nearly 50 years ago.",
    "l": [
     [
-     "phys.org",
-     "https://phys.org/news/2026-12-evidence-solar-neutrino-absorption-argon.html"
+     "sciencedaily.com",
+     "https://www.sciencedaily.com/releases/2026/12/261215010435.htm"
     ]
    ]
   }
